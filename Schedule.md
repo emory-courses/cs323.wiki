@@ -28,6 +28,6 @@
 |11/25| [Network flow: Simplex algorithm]() | | [hw 4]() |
 |11/27| **Thanksgiving recess** | ||
 |12/02| [Intractability]() | ||
-|12/04| Bipartite graphs | ||
+|12/04| [Graph matching]() | ||
 |12/09| Review session | ||
 |12/17| **Final exam** | ||
