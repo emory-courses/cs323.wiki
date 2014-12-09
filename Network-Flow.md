@@ -1,6 +1,9 @@
+01234567890123456789012345678901234567890123456789012345678901234567890
+
 ## Ford-Fulkerson Algorithm
 
-* Create a package `graph.flow`.
+* Create a package [`graph.flow`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/flow).
+* Download the [`MaxFlow`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/flow/MaxFlow.java) and [`MFAlgorithm`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/flow/MFAlgorithm.java) classes.
 * Create a class `FordFulkerson` under `graph.flow`.
 * Create a method `getMaximumFlow` under `FordFulkerson`.
  * `@param graph` a graph.
