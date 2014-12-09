@@ -1,33 +1,33 @@
 || Topics | More | Assignments |
 |:---:|---|---|---|
-|08/28| [Introduction]() | | |
-|09/02| [Search and Select]() | | [quiz 1]() |
-|09/04| [Priority queues]() | | |
-|09/09| [Sort: comparison-based]() | | [quiz 2]() |
-|09/11| [Sort: divide & conquer]() | | [hw 1]() |
-|09/16| [Sort: distribution-based]() | | [quiz 3]() |
-|09/18| [Binary search trees]() | | |
-|09/23| [Balanced BST]() | | [quiz 4]() | 
-|09/25| [Tries]() | | [hw 2]() |
-|09/30| [Dynamic programming]() |  | [quiz 5] | 
-|10/02| [Longest common subsequences]() | | | 
-|10/07| [Knapsack problem]() | ||
-|10/09| Guest lecture | ||
-|10/14| **Fall break** | ||
-|10/16| [Review session]() | | |
-|10/21| **Midterm exam** | ||
-|10/23| [Midterm review]() | | |
-|10/28| [Minimum spanning trees: undirected]() | | [quiz 6]() |
-|10/30| [Minimum spanning trees: directed]() | | |
-|11/04| [Minimum spanning trees: directed]() | | [quiz 7]() |
-|11/06| [Topological sort]() | | [hw 3]() |
-|11/11| [Shorted path: Dijkstra's algorithm]() | | [quiz 8]() |
-|11/13| Shorted path: A* search | ||
-|11/18| Guest lecture | ||
-|11/20| [Network flow: Fork-Fulkerson algorithm]() | | [quiz 9]() |
-|11/25| [Network flow: Simplex algorithm]() | | [hw 4]() |
-|11/27| **Thanksgiving recess** | ||
-|12/02| [Intractability]() | ||
-|12/04| [Graph matching]() | ||
-|12/09| Review session | ||
-|12/17| **Final exam** | ||
+|01/14| [Introduction]() | | |
+|01/19| Martin Luther King Day | | |
+|01/21| [Search and Select]() | | [quiz 1]() |
+|01/26| [Priority queues]() | | |
+|01/28| [Sort: comparison-based]() | | [quiz 2]() |
+|02/02| [Sort: divide & conquer]() | | [hw 1]() |
+|02/04| [Sort: distribution-based]() | | [quiz 3]() |
+|02/09| [Binary search trees]() | | |
+|02/11| [Balanced binary search trees]() | | [quiz 4]() | 
+|02/16| [Tries]() | | [hw 2]() |
+|02/18| [Dynamic programming]() |  | [quiz 5]() | 
+|02/23| [Longest common subsequences]() | | | 
+|02/25| [Knapsack problem]() | ||
+|03/02| [Review session]() | | |
+|03/04| **Midterm exam** | ||
+|03/09| Spring break | | |
+|03/11| Spring break | | |
+|03/16| [Midterm review]() | ||
+|03/18| [Minimum spanning trees: undirected]() | | [quiz 6]() |
+|03/23| [Minimum spanning trees: correctness]() | | |
+|03/25| [Minimum spanning trees: directed]() | | [quiz 7]() |
+|03/30| [Topological sort]() | | [hw 3]() |
+|04/01| [Network flow: Fork-Fulkerson algorithm]() | | [quiz 8]() |
+|04/06| [Network flow: min-max theorem]() | |  |
+|04/08| [Matching: Blossom algorithm]() | |[quiz 9]()|
+|04/13| [Matching: Hopcroft–Karp algorithm]() | | [hw 4]() |
+|04/15| [Shorted path: A* search]() | | [quiz 10]() |
+|04/20| [Simplex algorithm]() | ||
+|04/22| [Intractability]()  | ||
+|04/27| [Review session]() | | |
+|##/##| **Final exam** | ||
