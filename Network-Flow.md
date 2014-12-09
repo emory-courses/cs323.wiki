@@ -10,7 +10,7 @@
  * `@param target` the target vertex.
  * `@return` the maximum flow from the source to the target vertices.
  * Find each augmenting path using depth-first search.
- * [Ford-Fulkerson](http://en.wikipedia.org/wiki/Ford–Fulkerson_algorithm) algorithm.
+ * [Ford-Fulkerson](http://en.wikipedia.org/wiki/Ford–Fulkerson_algorithm).
 
 ## Links
 * [Online simplex tool](http://www.zweigmedia.com/RealWorld/simplex.html).
