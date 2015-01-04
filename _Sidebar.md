@@ -1,4 +1,4 @@
-#### CS323: Data Structures and Algorithms
+#### Data Structures and Algorithms
 * [Syllabus](Syllabus).
 * [Schedule](Schedule).
 
