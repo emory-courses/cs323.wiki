@@ -25,7 +25,7 @@ static public void main(String[] args)
 }
 ```
 * Run the program by choosing `Run -> Run`.
-* If you see `15` on the console, your program is successfully run.
+* If you see `5` on the console, your program is successfully run.
 
 ## JUnit Test
 
