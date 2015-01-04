@@ -36,10 +36,10 @@ static public void main(String[] args)
  * Make sure to include the [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html) annotation.
 ```
 @Test
-public void testSum()
+public void getMiddleIndexTest()
 {
     assertEquals(MathUtils.getMiddleIndex(0, 10), 5);
 }
 ```
 * Run the test by choosing `Run -> Run`.
-* If you see a green bar, all your tests have passed.
+* If you see a green bar, your test has passed.
