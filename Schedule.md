@@ -1,6 +1,6 @@
 || Topics | | Assignments |
 |:---:|---|---|---|
-|01/14| [Introduction]() | | |
+|01/14| [Introduction]() | [ex](Getting-Started) | |
 |01/19| Martin Luther King Day | | |
 |01/21| [Search and Select]() | | [quiz 1]() |
 |01/26| [Priority queues]() | | |
