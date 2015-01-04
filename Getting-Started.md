@@ -14,19 +14,14 @@
 * Create a class [`MathUtils`](../blob/master/src/main/java/edu/emory/mathcs/cs323/utils/MathUtils.java) by right-clicking `{cs323.utils} -> New -> Class`.
 * Add the following methods to the `MathUtils` class:
 ```
-static public int sum(int[] array)
+static public int getMiddleIndex(int beginIndex, int endIndex)
 {
-    int sum = 0;
-
-    for (int i : array)
-        sum += i;
-
-    return sum;
+    return beginIndex + (endIndex - beginIndex) / 2;
 }
-
+	
 static public void main(String[] args)
 {
-    System.out.println(sum(new int[]{1,2,3,4,5}));
+    System.out.println(getMiddleIndex(0, 10));
 }
 ```
 * Run the program by choosing `Run -> Run`.
@@ -43,7 +38,7 @@ static public void main(String[] args)
 @Test
 public void testSum()
 {
-    assertEquals(MathUtils.sum(new int[]{1,2,3,4,5}), 15);
+    assertEquals(MathUtils.getMiddleIndex(0, 10), 5);
 }
 ```
 * Run the test by choosing `Run -> Run`.
