@@ -1,4 +1,4 @@
-|| Topics | More | Assignments |
+|| Topics | | Assignments |
 |:---:|---|---|---|
 |01/14| [Introduction]() | | |
 |01/19| Martin Luther King Day | | |
@@ -18,11 +18,11 @@
 |03/09| Spring break | | |
 |03/11| Spring break | | |
 |03/16| [Midterm review]() | ||
-|03/18| [Minimum spanning trees: undirected]() | [ex](Minimum-Spanning-Trees) | [quiz 6](Minimum-Spanning-Trees) |
+|03/18| [Minimum spanning trees: undirected]() | [ex]() | [quiz 6]() |
 |03/23| [Minimum spanning trees: correctness]() | | |
-|03/25| [Minimum spanning trees: directed]() | | [quiz 7](Minimum-Spanning-Trees) |
+|03/25| [Minimum spanning trees: directed]() | | [quiz 7]() |
 |03/30| [Topological sort]() | | [hw 3]() |
-|04/01| [Network flow: Fork-Fulkerson algorithm]() | [ex](Network-Flow) | [quiz 8](Network-Flow) |
+|04/01| [Network flow: Fork-Fulkerson algorithm]() | [ex]() | [quiz 8]() |
 |04/06| [Network flow: Min-max theorem]() | |  |
 |04/08| [Matching: Blossom algorithm]() | |[quiz 9]()|
 |04/13| [Matching: Hopcroft–Karp algorithm]() | | [hw 4]() |
