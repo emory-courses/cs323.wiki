@@ -22,7 +22,7 @@
 |03/23| [Minimum spanning trees: correctness]() | | |
 |03/25| [Minimum spanning trees: directed]() | | [quiz 7]() |
 |03/30| [Topological sort]() | | [hw 3]() |
-|04/01| [Network flow: Fork-Fulkerson algorithm]() | [ex]() | [quiz 8]() |
+|04/01| [Network flow: Fork-Fulkerson algorithm]() |  | [quiz 8]() |
 |04/06| [Network flow: Min-max theorem]() | |  |
 |04/08| [Matching: Blossom algorithm]() | |[quiz 9]()|
 |04/13| [Matching: Hopcroft–Karp algorithm]() | | [hw 4]() |
