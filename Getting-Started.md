@@ -42,4 +42,4 @@ public void getMiddleIndexTest()
 }
 ```
 * Run the test by choosing `Run -> Run`.
-* If you see a green bar, your test has passed.
+* If you see a green bar, your test is passed.
