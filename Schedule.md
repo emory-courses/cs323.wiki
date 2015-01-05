@@ -30,4 +30,4 @@
 |04/20| [Simplex algorithm]() | ||
 |04/22| [Intractability]()  | ||
 |04/27| [Review session]() | | |
-|##/##| **Final exam** | ||
+|05/04| **Final exam** | ||
