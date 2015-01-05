@@ -10,8 +10,8 @@
  * If it prompts to specify a working directory, keep the default one (`Workspace`).
  * If it shows a `Welcome` tab, close the tab.
 * Create a new project `CS323` by choosing `File -> New -> Java Project`.
-* Create a package `cs323.utils` by right-clicking `[CS323] -> New -> Package`.
-* Create a class [`MathUtils`](../blob/master/src/main/java/edu/emory/mathcs/cs323/utils/MathUtils.java) by right-clicking `{cs323.utils} -> New -> Class`.
+* Create a package `utils` by right-clicking `[CS323] -> New -> Package`.
+* Create a class [`MathUtils`](../blob/master/src/main/java/edu/emory/mathcs/cs323/utils/MathUtils.java) by right-clicking `{utils} -> New -> Class`.
 * Add the following methods to the `MathUtils` class:
 ```
 static public int getMiddleIndex(int beginIndex, int endIndex)
