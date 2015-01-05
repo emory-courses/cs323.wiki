@@ -3,19 +3,11 @@
 * Class hours and location: MW 11:30 - 12:45, MSC W201.
 * Prerequisites: CS 171 and CS 224.
 
-## Instructor
+## Office Hours
 
-* [Jinho Choi](http://mathcs.emory.edu/~choi).
-* Office hours and location: TR 1:00 - 3:00, MSC E414.
-
-## Teaching Assistants
-
-* Henry Chen:
- * Email: yu-hsin.chen@emory.edu.
- * Office hours and location: TBA.
-* Alex Lutz:
- * Email: ajlutz@emory.edu.
- * Office hours and location: TBA.
+* [Jinho Choi](http://mathcs.emory.edu/~choi): TR 1:00 - 3:00, MSC E414.
+* Henry Chen: TBA.
+* Alex Lutz: TBA.
 
 ## Textbook
 
