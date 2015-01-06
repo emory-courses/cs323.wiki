@@ -11,7 +11,7 @@
 |02/11| [Balanced binary search trees]() | | [quiz 4]() | 
 |02/16| [Tries]() | | [hw 2]() |
 |02/18| [Dynamic programming]() |  | [quiz 5]() | 
-|02/23| [Longest common subsequences]() | | | 
+|02/23| [Minimum edit distance]() | | | 
 |02/25| [Knapsack problem]() | ||
 |03/02| [Review session]() | | |
 |03/04| **Midterm exam** | ||
