@@ -3,7 +3,7 @@
 |01/14| [Introduction]() | [ex](Getting-Started) | |
 |01/19| Martin Luther King day | | |
 |01/21| [Search and select]() | | [quiz 1]() |
-|01/26| [Priority queues]() | | |
+|01/26| [Binary heap]() | | |
 |01/28| [Sort: comparison-based]() | | [quiz 2]() |
 |02/02| [Sort: divide & conquer]() | | [hw 1]() |
 |02/04| [Sort: distribution-based]() | | [quiz 3]() |
