@@ -18,8 +18,8 @@
 |03/09| Spring break | | |
 |03/11| Spring break | | |
 |03/16| [Midterm review]() | ||
-|03/18| [Minimum spanning trees: undirected]() |  | [quiz 6]() |
-|03/23| [Minimum spanning trees: correctness]() | | |
+|03/18| [Disjoint sets]() |  | [quiz 6]() |
+|03/23| [Minimum spanning trees: undirected]() | | |
 |03/25| [Minimum spanning trees: directed]() | | [quiz 7]() |
 |03/30| [Topological sort]() | | [hw 3]() |
 |04/01| [Network flow: Fork-Fulkerson algorithm]() |  | [quiz 8]() |
