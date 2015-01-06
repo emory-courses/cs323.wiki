@@ -5,7 +5,7 @@
 
 ## Office Hours
 
-* [Jinho Choi](http://mathcs.emory.edu/~choi): TR 13:00 - 15:00, MSC E414.
+* [Jinho Choi](http://mathcs.emory.edu/~choi): TR 1:00 - 3:00, MSC E414.
 * Henry Chen: TBA.
 * Alex Lutz: TBA.
 
