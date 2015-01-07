@@ -1,7 +1,7 @@
 || Topics | | Assignments |
 |:---:|---|---|---|
 |01/14| [Introduction]() | [ex](Getting-Started) | |
-|01/19| Martin Luther King day | | |
+|01/19| Martin Luther King day | [ex](Search-and-Select) | |
 |01/21| [Search and select]() | | [quiz 1]() |
 |01/26| [Binary heap]() | | |
 |01/28| [Sort: comparison-based]() | | [quiz 2]() |
