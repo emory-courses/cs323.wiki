@@ -43,3 +43,9 @@ public void getMiddleIndexTest()
 ```
 * Run the test by choosing `Run -> Run`.
 * If you see a green bar, your test is passed.
+
+## Quiz
+
+* Login to `lab0z.mathcs.emory.edu`.
+* Create a directory `quiz0` under the `cs323` directory.
+* Put `MathUtils.java` and `MathUtilsTest.java` under `cs323/quiz0`.
