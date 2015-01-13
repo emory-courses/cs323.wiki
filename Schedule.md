@@ -1,6 +1,6 @@
 || Topics | | Assignments |
 |:---:|---|---|---|
-|01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf) | [ex](Getting-Started) | |
+|01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf) | [ex](Getting-Started) | [quiz 0](Getting-Started) |
 |01/19| Martin Luther King day | | |
 |01/21| [Search and select]() | [ex](Search-and-Select) | [quiz 1]() |
 |01/26| [Binary heap]() | | |
