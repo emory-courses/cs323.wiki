@@ -10,35 +10,64 @@
 
 ## Linear and Binary Search
 
-* Create classes [`LinearSearch`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/search/LinearSearch.java) and [`BinarySearch`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/search/BinarySearch.java) under the `search` package.
- * Inherit the `ISearch` interface.
- * Make a generic type `T extends`[`Comparable<T>`](http://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html).
+* Create classes [`LinearSearch`](../tree/master/src/main/java/edu/emory/mathcs/cs323/search/LinearSearch.java) and [`BinarySearch`](../tree/master/src/main/java/edu/emory/mathcs/cs323/search/BinarySearch.java) under `search`.
+ * Implement `ISearch`.
+ * Make a generic type `T extends`[`Comparable<T>`].
 * Override the `search` method in each class for [linear](http://en.wikipedia.org/wiki/Linear_search) and [binary](http://en.wikipedia.org/wiki/Binary_search_algorithm) search.
  * For binary search, assume that the input list is sorted in ascending order.
 
+## Select Abstract Class
+
+* Create a package [`select`](../tree/master/src/main/java/edu/emory/mathcs/cs323/select).
+* Create an abstract class [`AbstractSelect`](../tree/master/src/main/java/edu/emory/mathcs/cs323/select/AbstractSelect.java) under `select`.
+ * Make a generic type `T extends`[`Comparable<T>`](http://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html).
+* Declare an abstract method `select`.
+ * `@param list` a list of unsorted keys.
+ * `@param k` the k'th maximum key to search.
+ * `@return` the k'th maximum key in the list.
+ * `@throws`[`IllegalArgumentException`](http://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) if the size of the list is smaller than `k`.
+
+## Dumb Select
+
+* Create a class [`DumbSelect`](../tree/master/src/main/java/edu/emory/mathcs/cs323/select/DumbSelect.java) under `select`.
+ * Extend `AbstractSelect`.
+ * Make a generic type `T extends`[`Comparable<T>`]
+* Override the `select` method in the class.
+ * Make a copy of the input list.
+ * Find and remove the maximum key from the copied list.
+ * Repeat this procedure `k` times, and return the last maximum key.
+
+## Smart Select
+
+* Create a class [`SmartSelect`](../tree/master/src/main/java/edu/emory/mathcs/cs323/select/SmartSelect.java) under `select`.
+ * Extend `AbstractSelect`.
+ * Make a generic type `T extends`[`Comparable<T>`]
+* Override the `select` method in the class.
+ * Create a new empty list, `maxK`.
+ * For each key in the input list,
+   * Add the key to `maxK`.
+    * If the size of `maxK` is greater than `k`, remove the minimum key in `maxK`.
+  * Return the minimum key in L.
+
 ## Accuracy Test
 
-* Create a list of comparable keys (e.g., Integer).
- * For linear and binary search, the keys are in random and ascending order, respectively (make sure the list consists of redundant keys).
-* Test if the `search` method in [`LinearSearch`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/search/LinearSearch.java) and [`BinarySearch`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/search/BinarySearch.java):
- * Returns the correct indexes for all keys in the list.
- * Returns a negative integer for any key not in the list.
-* [`SearchTest#testAccuracy()`](https://github.com/jdchoi77/emory-courses/blob/master/src/test/java/edu/emory/mathcs/cs323/search/SearchTest.java).
+* Assess `LinearSearch` and `BinarySearch` using:
+ * [`SearchTest#testAccuracy()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/search/SearchTest.java).
+* Assess `DumbSelect` and `SmartSelect` using:
+ * [`SelectTest#testAccuracy()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/search/SelectTest.java).
 
-## Speed Test
+## Speed Comparison
 
-* Create 10 lists of sizes 100, 200, ..., 1000 of random integers in ascending order.
-* For each list, search for 1M random integers.
- * For each algorithm, measure the time it takes to search the 1M integers.
- * Make sure both algorithms are searching for the same list of random integers.
-* [`SearchTest#testSpeed()`](https://github.com/jdchoi77/emory-courses/blob/master/src/test/java/edu/emory/mathcs/cs323/search/SearchTest.java).
+* Compare the speeds of `LinearSearch` and `BinarySearch` using:
+ * [`SearchTest#compareSpeed()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/search/SearchTest.java).
+* Compare the speeds of `DumbSelect` and `SmartSelect` using:
+ * [`SelectTest#compareSpeed()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/search/SelectTest.java).
 
 ## Quiz
 
-* Imagine that the following condition didn't exist in [`BinarySearch`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/search/BinarySearch.java) (lines 43, 44).
+* Imagine that the following condition didn't exist in [`BinarySearch`](../tree/master/src/main/java/edu/emory/mathcs/cs323/search/BinarySearch.java) (lines 45-46).
 ```
 if (beginIndex > endIndex)
   return -1;
 ```
-* What kind of exception or error would this program throw if an empty list were passed to the `search` method?
-* Give a list with more than one comparable key, sorted in ascending order, that would make this program throw a different kind of exception or error.  Explain why this would be thrown.
+* Give a list of integers containing more than one key, sorted in ascending order, that would make `BinarySearch` throw a different kind of exception or error.  Explain why this would be thrown.
