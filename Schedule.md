@@ -1,8 +1,8 @@
 || Topics | | Assignments |
 |:---:|---|---|---|
-|01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf) | [ex](Getting-Started#Quiz) | [quiz 0](Getting-Started) |
+|01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf) | [ex](Getting-Started) | [quiz 0](Getting-Started#quiz) |
 |01/19| Martin Luther King day | | |
-|01/21| [Search and select]() | [ex](Search-and-Select) | [quiz 1](Search-and-Select#Quiz) |
+|01/21| [Search and select]() | [ex](Search-and-Select) | [quiz 1](Search-and-Select#quiz) |
 |01/26| [Binary heap]() | | |
 |01/28| [Sort: comparison-based]() | | [quiz 2]() |
 |02/02| [Sort: divide & conquer]() | | [hw 1]() |
