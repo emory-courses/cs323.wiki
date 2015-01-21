@@ -47,7 +47,7 @@
  * For each key in the input list,
    * Add the key to `maxK`.
     * If the size of `maxK` is greater than `k`, remove the minimum key in `maxK`.
-  * Return the minimum key in L.
+  * Return the minimum key in `maxK`.
 
 ## Accuracy Test
 
