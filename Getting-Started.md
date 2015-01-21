@@ -11,7 +11,7 @@
  * If it shows a `Welcome` tab, close the tab.
 * Create a new project `CS323` by choosing `File -> New -> Java Project`.
 * Create a package `utils` by right-clicking `[CS323] -> New -> Package`.
-* Create a class [`MathUtils`](../blob/master/src/main/java/edu/emory/mathcs/cs323/utils/MathUtils.java) by right-clicking `{utils} -> New -> Class`.
+* Create a class [`MathUtils`](../tree/master/src/main/java/edu/emory/mathcs/cs323/utils/MathUtils.java) by right-clicking `{utils} -> New -> Class`.
 * Add the following methods to the `MathUtils` class:
 ```
 static public int getMiddleIndex(int beginIndex, int endIndex)
@@ -31,7 +31,7 @@ static public void main(String[] args)
 
 * Right click on the `CS323` project and choose `Build Path -> Add Libraries`.
 * Choose `JUnit` and add `JUnit 4`.
-* Create a class [`MathUtilsTest`](../blob/master/src/test/java/edu/emory/mathcs/cs323/utils/MathUtilsTest.java) under the `utils` package.
+* Create a class [`MathUtilsTest`](../tree/master/src/test/java/edu/emory/mathcs/cs323/utils/MathUtilsTest.java) under the `utils` package.
 * Add the following method to the `MathUtilsTest` class.
  * Make sure to include the [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html) annotation.
 ```
