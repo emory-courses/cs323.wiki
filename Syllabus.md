@@ -6,7 +6,7 @@
 ## Office Hours
 
 * [Jinho Choi](http://mathcs.emory.edu/~choi): TR 1 - 3pm, MSC E414.
-* Henry Chen, Alex Lutz: Fri 3 - 6pm, MSC E308A.
+* [Henry Chen](http://yuhsinchen.info), Alex Lutz: Fri 3 - 6pm, MSC E308A.
 
 ## Textbook
 
