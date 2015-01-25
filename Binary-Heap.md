@@ -46,11 +46,3 @@
  * Measure the time it takes to `add` and `removeMax` all keys in each list.
  * Repeat this procedure 1K times, and sum the times for each algorithm.
 * [`PriorityQueueTest#testSpeed()`](https://github.com/jdchoi77/emory-courses/blob/master/src/test/java/edu/emory/mathcs/cs323/queue/PriorityQueueTest.java).
-
-## Extra Credit
-
-* Create a class `HeapSelect` under the `select` package.
- * The class extends the `AbstractSelect` class.
-* Define the `select` method.
- * Use [`BinaryHeap`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/queue/BinaryHeap.java) for finding the k'th maximum key.
-* Compare the speeds between [`SmartSelect`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/select/SmartSelect.java) and `HeapSelect` using [`SelectTest#testSpeed()`](https://github.com/jdchoi77/emory-courses/blob/master/src/test/java/edu/emory/mathcs/cs323/select/SelectTest.java).
