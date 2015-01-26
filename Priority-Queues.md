@@ -11,7 +11,7 @@
 (http://docs.oracle.com/javase/8/docs/api/java/util/NoSuchElementException.html) if the queue is empty.
 * Declare an abstract method `size`.
  * `@return` the number of keys in this queue.
-* Define an abstract method `isEmpty`.
+* Define a method `isEmpty`.
  * `@return` true if the queue is empty; otherwise, false.
 
 ## Eager Priority Queue
