@@ -14,6 +14,19 @@
 * Define an abstract method `isEmpty`.
  * `@return` true if the queue is empty; otherwise, false.
 
+## Eager Priority Queue
+
+* Create a class [`EagerPriorityQueue`](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue/EagerPriorityQueue.java) under `queue`.
+ * Extend the `AbstractPriorityQueue` class.
+ * Make a generic type `T extends`[`Comparable<T>`].
+ * `List<T> l_keys` - contains all keys. 
+* Override the `add` method.
+ * Insert the key to `l_keys` such that `l_keys` maintains to be in ascending order.
+* Override the `removeMax` method.
+ * Remove and return the last key in `l_keys`.
+* Override the `size` method.
+ * `@return` the size of `l_keys`.
+
 ## Binary Heap
 
 * Create a class [`BinaryHeap`](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue/BinaryHeap.java) under the `queue` package.
@@ -30,19 +43,9 @@
 * Override the `size` method.
  * `@return` `n_size`.
 
-## Accuracy Test
+## Evaluation
 
-* Create a list of random comparable keys.
-* Add all keys in the list to a priority queue.
-* Test if the `removeMax` method in [`EagerPriorityQueue`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/queue/EagerPriorityQueue.java) and [`BinaryHeap`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/queue/BinaryHeap.java):
- * Returns the correct key.
- * Throws the [No Such Element Exception](http://docs.oracle.com/javase/8/docs/api/java/util/NoSuchElementException.html) if the queue is empty.
-* [`PriorityQueueTest#testAccuracy()`](https://github.com/jdchoi77/emory-courses/blob/master/src/test/java/edu/emory/mathcs/cs323/queue/PriorityQueueTest.java).
-
-## Speed Comparison
-
-* Create lists of 100, 200, ..., 1000 random comparable keys.
-* For each algorithm,
- * Measure the time it takes to `add` and `removeMax` all keys in each list.
- * Repeat this procedure 1K times, and sum the times for each algorithm.
-* [`PriorityQueueTest#testSpeed()`](https://github.com/jdchoi77/emory-courses/blob/master/src/test/java/edu/emory/mathcs/cs323/queue/PriorityQueueTest.java).
+* Assess `EagerPriorityQueue` and `BinaryHeap` using:
+ * [`PriorityQueueTest#testAccuracy()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/queue/PriorityQueueTest.java).
+* Compare the speeds of `EagerPriorityQueue` and `BinaryHeap` using:
+ * [`PriorityQueueTest#testSpeed()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/queue/PriorityQueueTest.java).
