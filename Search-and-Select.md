@@ -49,15 +49,12 @@
     * If the size of `maxK` is greater than `k`, remove the minimum key in `maxK`.
   * Return the minimum key in `maxK`.
 
-## Accuracy Test
+## Evaluation
 
 * Assess `LinearSearch` and `BinarySearch` using:
  * [`SearchTest#testAccuracy()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/search/SearchTest.java).
 * Assess `DumbSelect` and `SmartSelect` using:
  * [`SelectTest#testAccuracy()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/search/SelectTest.java).
-
-## Speed Comparison
-
 * Compare the speeds of `LinearSearch` and `BinarySearch` using:
  * [`SearchTest#compareSpeed()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/search/SearchTest.java).
 * Compare the speeds of `DumbSelect` and `SmartSelect` using:
