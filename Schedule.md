@@ -4,7 +4,7 @@
 |01/19| Martin Luther King day | | |
 |01/21| [Search and select](http://mathcs.emory.edu/~choi/courses/cs323/slides/search_and_select.pdf) | [ex](Search-and-Select) | [quiz 1](Search-and-Select#quiz) |
 |01/26| [Priority Queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [ex](Priority-Queues) | |
-|01/28| [Sort: comparison-based]() | [ex](Comparison-based-Sort) | [quiz 2]() |
+|01/28| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [ex](Comparison-based-Sort) | [quiz 2]() |
 |02/02| [Sort: divide & conquer]() | | [hw 1]() |
 |02/04| [Sort: distribution-based]() | | [quiz 3]() |
 |02/09| [Binary search trees]() | | |
