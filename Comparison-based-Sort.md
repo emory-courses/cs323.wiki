@@ -13,21 +13,15 @@
 * Assess all sorting algorithms using:
  * [`SortTest#testAccuracy()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java).
 * Compare the speeds of all sorting algorithms using:
- * [SortTest#compareSpeeds()](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java).
-
-## Comparison and Assignment Counts
-
-* Create lists of 100, 200, ..., 1000 random comparable keys.
-* For each algorithm,
- * Count the number of comparisons and assignments performed in each list.
- * Repeat this procedure 1K times, and sum the counts for each algorithm.
-* [`SortTest#countOperations()`](https://github.com/jdchoi77/emory-courses/blob/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java).
+ * [`SortTest#compareSpeeds()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java).
+* Compare the assignments of all sorting algorithms using:
+ * [`SortTest#countOperations()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java).
 
 ## Quiz
 
-* Create a class `ShellSortHibbard` under the `sort` package.
- * The class extends the `AbstractSort` class.
-* Define the `sort` method.
- * Implement the [shell sort](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/sort/ShellSort.java) algorithm.
+* Create a class `ShellSortHibbard` under `sort`.
+ * Extend the `AbstractSort` class.
+* Override the `sort` method.
+ * Implement the [shell sort](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/ShellSort.java) algorithm.
  * Use the [`Hibbard`](http://en.wikipedia.org/wiki/Shellsort) sequence for the gaps.
 * Compare the performance between `ShellSort` and `ShellSortHibbard` using lists of 100, 200, ..., 1000 random keys for speeds, comparison counts, and assignment counts.
