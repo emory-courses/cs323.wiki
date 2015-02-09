@@ -1,14 +1,3 @@
-## Video Tutorials ##
-
-* [Smart select](https://www.youtube.com/watch?v=rCGP0wy0Z8k&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=1)
-* [Binary heap](https://www.youtube.com/watch?v=PwhWhPco8rM&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=2)
-* [Heap sort](https://www.youtube.com/watch?v=Lsyxu7nHp5Q&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=3)
-* [Shell sort](https://www.youtube.com/watch?v=j818Yud-ruc&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=4)
-* [Merge sort](https://www.youtube.com/watch?v=hhznLHghePM&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=5)
-* [Quick sort](https://www.youtube.com/watch?v=d04LGwrmHmA&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=6)
-* [Bucket sort](https://www.youtube.com/watch?v=NvZG0dZ60RQ&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=7)
-* [Radix sort](https://www.youtube.com/watch?v=GUHGMtNo6RQ&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=8)
-
 || Topics | | Assignments |
 |:---:|---|---|---|
 |01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf) | [ex](Getting-Started) | [quiz 0](Getting-Started#quiz) |
@@ -18,7 +7,7 @@
 |01/28| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [ex](Comparison-based-Sort) | [quiz 2](Comparison-based-Sort#quiz) |
 |02/02| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1](Homework-1) |
 |02/04| [Sort: distribution-based]() | [ex](Distribution-based-Sort) | [quiz 3](Distribution-based-Sort#quiz) |
-|02/09| [Binary search trees]() | | |
+|02/09| [Binary search trees]() | [ex](Binary-Search-Trees) | |
 |02/11| [Balanced binary search trees]() | | [quiz 4]() | 
 |02/16| [Tries]() | | [hw 2]() |
 |02/18| [Dynamic programming]() |  | [quiz 5]() | 
@@ -42,3 +31,14 @@
 |04/22| [Intractability]()  | ||
 |04/27| [Review session]() | | |
 |05/04| **Final exam** | ||
+
+## Video Tutorials ##
+
+* [Smart select](https://www.youtube.com/watch?v=rCGP0wy0Z8k&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=1)
+* [Binary heap](https://www.youtube.com/watch?v=PwhWhPco8rM&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=2)
+* [Heap sort](https://www.youtube.com/watch?v=Lsyxu7nHp5Q&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=3)
+* [Shell sort](https://www.youtube.com/watch?v=j818Yud-ruc&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=4)
+* [Merge sort](https://www.youtube.com/watch?v=hhznLHghePM&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=5)
+* [Quick sort](https://www.youtube.com/watch?v=d04LGwrmHmA&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=6)
+* [Bucket sort](https://www.youtube.com/watch?v=NvZG0dZ60RQ&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=7)
+* [Radix sort](https://www.youtube.com/watch?v=GUHGMtNo6RQ&list=PLeWSh_kT5fhSN9A0cMJujOWjw0E_Ww2Ws&index=8)
