@@ -44,8 +44,8 @@
 * Create a class `ProbabilityBucketSort` under the `sort` package.
  * Inherit the `AbstractBucketSort<Double>` class.
 * Define a constructor.
- * Call `super` with an appropriate bucket size given the input range of [0, 1], and `sort = true`.
+ * Call `super` with an appropriate bucket size given the input range of [0, 1), and `sort = true`.
 * Override the `getBucketIndex` method.
- * `@return` the index of the bucket that `key`&isin;[0, 1] should be inserted.
+ * `@return` the index of the bucket that `key`&isin;[0, 1) should be inserted.
 * Create a class `ProbabilityBucketSortTest` under the `sort` package, and define a method `test` to evaluate the accuracy of your algorithm using 10 different lists of 100 random double values between 0 and 1.
  * See [`SortTest#testAccuracy`](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java) and [`Random#nextDouble`](http://docs.oracle.com/javase/8/docs/api/java/util/Random.html).
