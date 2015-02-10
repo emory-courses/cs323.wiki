@@ -6,7 +6,7 @@
 |01/26| [Priority Queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [ex](Priority-Queues) | |
 |01/28| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [ex](Comparison-based-Sort) | [quiz 2](Comparison-based-Sort#quiz) |
 |02/02| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1](Homework-1) |
-|02/04| [Sort: distribution-based]() | [ex](Distribution-based-Sort) | [quiz 3](Distribution-based-Sort#quiz) |
+|02/04| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [ex](Distribution-based-Sort) | [quiz 3](Distribution-based-Sort#quiz) |
 |02/09| [Binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) | [ex](Binary-Search-Trees) | |
 |02/11| [Balanced binary search trees]() | | [quiz 4]() | 
 |02/16| [Tries]() | | [hw 2]() |
