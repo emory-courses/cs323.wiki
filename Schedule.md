@@ -8,7 +8,7 @@
 |02/02| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1](Homework-1) |
 |02/04| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [ex](Distribution-based-Sort) | [quiz 3](Distribution-based-Sort#quiz) |
 |02/09| [Binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) | [ex](Binary-Search-Trees) | |
-|02/11| [Balanced binary search trees]() | | [quiz 4]() | 
+|02/11| [Balanced binary search trees]() | [ex](Balanced-Binary-Search-Trees) | [quiz 4](Balanced-Binary-Search-Trees#quiz) | 
 |02/16| [Tries]() | | [hw 2]() |
 |02/18| [Dynamic programming]() |  | [quiz 5]() | 
 |02/23| [Minimum edit distance]() | | | 
