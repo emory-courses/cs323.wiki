@@ -71,7 +71,7 @@ Pick:
 * [`TrieNode`](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie/TrieNode.java) has two more methods now.
  * `getChildrenMap()` returns the children map of this node.
  * `isEndState()` returns `true` if this node contains the last character in any string.
-* I wrote [`LengthComparator`](../tree/master/src/main/java/edu/emory/mathcs/utils/LengthComparator.java), which can be used for comparing string lengths.
+* I wrote [`LengthComparator`](../tree/master/src/main/java/edu/emory/mathcs/cs323/utils/LengthComparator.java), which can be used for comparing string lengths.
 * Take a look at [Map](http://docs.oracle.com/javase/7/docs/api/java/util/Map.html) if you are not familiar with methods in the standard library.
 * If you are having trouble with implementing `getCandidates`, think about how to traverse the trie given any node.
 * If you are having trouble with implementing `pickCandidate`, take a look at [`Trie#put`](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie/Trie.java).
