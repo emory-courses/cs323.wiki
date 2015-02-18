@@ -1,8 +1,8 @@
 ## Fibonacci Sequence
 
-* Create a package [`cs323.dynamic.fibonacci`](https://github.com/jdchoi77/emory-courses/tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci).
-* Download the [`AbstractFibonacci`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci/AbstractFibonacci.java) class and put it under `fibonacci`.
-* Create classes [`RFibonacci`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci/RFibonacci.java), [`LFibonacci`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci/LFibonacci.java), [`DFibonacci`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci/DFibonacci.java) under `fibonacci`.
+* Create a package [`cs323.dynamic.fibonacci`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci).
+* Download the [`AbstractFibonacci`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci/AbstractFibonacci.java) class and put it under `fibonacci`.
+* Create classes [`RFibonacci`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci/RFibonacci.java), [`LFibonacci`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci/LFibonacci.java), [`DFibonacci`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/fibonacci/DFibonacci.java) under `fibonacci`.
  * Extend `AbstractFibonacci`.
 * Override the `get2p` method under `RFibonacci`, `LFibonacci`, `DFibonacci` using recursion, dynamic programming, and a loop, respectively.
  * `@param k` must be greater than 1.
@@ -10,9 +10,9 @@
 
 ## Tower of Hanoi
 
-* Create a package [`cs323.dynamic.hanoi`](https://github.com/jdchoi77/emory-courses/tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi).
-* Download the [`AbstractHanoi`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/AbstractHanoi.java) class and put it under `hanoi`.
-* Create classes [`RHanoi`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/RHanoi.java) and [`DHanoi`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/DHanoi.java) under `hanoi`.
+* Create a package [`cs323.dynamic.hanoi`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi).
+* Download the [`AbstractHanoi`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/AbstractHanoi.java) class and put it under `hanoi`.
+* Create classes [`RHanoi`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/RHanoi.java) and [`DHanoi`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/DHanoi.java) under `hanoi`.
  * These classes extend `AbstractHanoi`.
 * Override the `solve` method under `RHanoi` and `DHanoi` using recursion and dynamic programming, respectively.
  * `@param n` the total number of rings.
@@ -23,9 +23,9 @@
 
 ## Longest Common Subsequence
 
-* Create a package [`cs323.dynamic.lcs`](https://github.com/jdchoi77/emory-courses/tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/lcs).
-* Download the [`AbstractLCS`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/lcs/AbstractLCS.java) class and put it under `lcs`.
-* Create classes [`RLCS`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/lcs/RLCS.java) and [`DLCS`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/lcs/DLCS.java) under `lcs`.
+* Create a package [`cs323.dynamic.lcs`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/lcs).
+* Download the [`AbstractLCS`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/lcs/AbstractLCS.java) class and put it under `lcs`.
+* Create classes [`RLCS`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/lcs/RLCS.java) and [`DLCS`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/lcs/DLCS.java) under `lcs`.
  * These classes extend `AbstractLCS`.
 * Override the `solve` method under `RLCS` and `DLCS` using recursion and dynamic programming, respectively.
  * `@param c` the first array of characters.
@@ -36,9 +36,9 @@
 
 ## Knapsack Problem
 
-* Create a package [`cs323.dynamic.knapsack`](https://github.com/jdchoi77/emory-courses/tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/knapsack).
-* Download the [`AbstractKnapsack`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/knapsack/AbstractKnapsack.java) class and put it under `lcs`.
-* Create classes [`RKnapsack`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/knapsack/RKnapsack.java) and [`DKnapsack`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/knapsack/DKnapsack.java) under `knapsack`.
+* Create a package [`cs323.dynamic.knapsack`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/knapsack).
+* Download the [`AbstractKnapsack`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/knapsack/AbstractKnapsack.java) class and put it under `lcs`.
+* Create classes [`RKnapsack`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/knapsack/RKnapsack.java) and [`DKnapsack`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/knapsack/DKnapsack.java) under `knapsack`.
  * These classes extend `AbstractKnapsack`.
 * Override the `solve` method under `RKnapsack` and `DKnapsack` using recursion and dynamic programming, respectively.
  * `@param items` items to be entered into the knapsack.
@@ -48,6 +48,6 @@
 ## Quiz
 
 * For each k, how many times are the following methods called recursively?
- * [`RHanoi#solve(List<String> int, char, char, char)`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/RHanoi.java).
- * [`DHanoi#solve(List<String>, int, char, char, char, Map<String,int[]>)`](https://github.com/jdchoi77/emory-courses/blob/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/DHanoi.java).
+ * [`RHanoi#solve(List<String> int, char, char, char)`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/RHanoi.java).
+ * [`DHanoi#solve(List<String>, int, char, char, char, Map<String,int[]>)`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/DHanoi.java).
 * Is there any clear pattern between k and the number of the method calls in each class?  Explain the pattern if there is one.
