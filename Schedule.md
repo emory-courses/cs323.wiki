@@ -11,7 +11,7 @@
 |02/11| [Balanced binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [ex](Balanced-Binary-Search-Trees) | [quiz 4](Balanced-Binary-Search-Trees#quiz) | 
 |02/16| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2) |
 |02/18| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  | [quiz 5](Dynamic-Programming#quiz) | 
-|02/23| [Minimum edit distance]() | | | 
+|02/23| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | | 
 |02/25| [Knapsack problem]() | ||
 |03/02| [Review session]() | | |
 |03/04| **Midterm exam** | ||
