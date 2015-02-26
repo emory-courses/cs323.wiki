@@ -13,7 +13,7 @@
 |02/18| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  | [quiz 5](Dynamic-Programming#quiz) | 
 |02/23| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | | 
 |02/25| [Knapsack problem]() | ||
-|03/02| [Review session]() | | |
+|03/02| [Review session]() | | [practice](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-14f.pdf) |
 |03/04| **Midterm exam** | ||
 |03/09| Spring break | | |
 |03/11| Spring break | | |
