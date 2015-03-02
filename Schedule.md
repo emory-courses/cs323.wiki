@@ -5,11 +5,11 @@
 |01/21| [Search and select](http://mathcs.emory.edu/~choi/courses/cs323/slides/search_and_select.pdf) | [ex](Search-and-Select) | [quiz 1](Search-and-Select#quiz) |
 |01/26| [Priority Queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [ex](Priority-Queues) | |
 |01/28| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [ex](Comparison-based-Sort) | [quiz 2](Comparison-based-Sort#quiz) |
-|02/02| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1](Homework-1) |
+|02/02| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1](Homework-1), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw1.pdf) |
 |02/04| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [ex](Distribution-based-Sort) | [quiz 3](Distribution-based-Sort#quiz) |
 |02/09| [Binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) | [ex](Binary-Search-Trees) | |
 |02/11| [Balanced binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [ex](Balanced-Binary-Search-Trees) | [quiz 4](Balanced-Binary-Search-Trees#quiz) | 
-|02/16| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2) |
+|02/16| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2.pdf) |
 |02/18| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  | [quiz 5](Dynamic-Programming#quiz) | 
 |02/23| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | | 
 |02/25| [Knapsack problem]() | ||
