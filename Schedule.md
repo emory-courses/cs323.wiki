@@ -17,9 +17,9 @@
 |03/04| **Midterm exam** | ||
 |03/09| Spring break | | |
 |03/11| Spring break | | |
-|03/16| [Midterm review]() | ||
-|03/18| [Disjoint sets]() |  | [quiz 6]() |
-|03/23| [Minimum spanning trees: undirected]() | | |
+|03/16| [Midterm review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15s-sol.pdf) | ||
+|03/18| [Minimum spanning trees: undirected]() | [ex](Minimum-Spanning-Trees)  | [quiz 6](Minimum-Spanning-Trees#quiz) |
+|03/23| [Disjoint sets]() | | |
 |03/25| [Minimum spanning trees: directed]() | | [quiz 7]() |
 |03/30| [Topological sort]() | | [hw 3]() |
 |04/01| [Network flow: Fork-Fulkerson algorithm]() |  | [quiz 8]() |
