@@ -21,7 +21,7 @@
 |03/18| [Minimum spanning trees: undirected](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | [ex](Minimum-Spanning-Trees)  | [quiz 6](Minimum-Spanning-Trees#quiz-6) |
 |03/23| [Minimum spanning trees: proofs](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | |
 |03/25| [Minimum spanning trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_directed.pdf) | [ex](Minimum-Spanning-Trees) | [quiz 7](Minimum-Spanning-Trees#quiz-7) |
-|03/30| [Topological sort]() | | [hw 3]() |
+|03/30| [Topological sort]() | | [hw 3](Homework-3) |
 |04/01| [Network flow: Fork-Fulkerson algorithm]() |  | [quiz 8]() |
 |04/06| [Network flow: Min-max theorem]() | |  |
 |04/08| [Matching: Blossom algorithm]() | |[quiz 9]()|
