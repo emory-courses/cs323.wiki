@@ -1,6 +1,6 @@
 ## Quiz
 
-* Let `S` be the set of all vertices on the shortest path found by [Dijkstra’s algorithm](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/path/PathDijkstra.java).
+* Let `S` be the set of all vertices on the shortest path found by [Dijkstra’s algorithm](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/path/Dijkstra.java).
 * Prove that the `distances[u]` is the minimum length between the vertex `u` and the target vertex `t`.
 * Base case
  * When `|S| = 1`, it is true.
