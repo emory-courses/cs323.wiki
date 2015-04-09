@@ -23,11 +23,11 @@
 |03/25| [Minimum spanning trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_directed.pdf) | [ex](Minimum-Spanning-Trees) | [quiz 7](Minimum-Spanning-Trees#quiz-7) |
 |03/30| [Topological sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | | [hw 3](Homework-3) |
 |04/01| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  | [quiz 8](Shortest-Path#quiz) |
-|04/06| [Network flow]() | [ex](Network-Flow) |  |
-|04/08| [Matching: Blossom algorithm]() | |[quiz 9]()|
-|04/13| [Matching: Hopcroft–Karp algorithm]() | | [hw 4]() |
-|04/15| [Shorted path: A* search]() | | [quiz 10]() |
-|04/20| [Simplex algorithm]() | ||
+|04/06| [Network flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) |  |
+|04/08| [Network flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 9](Network-Flow)|
+|04/13| [Simplex algorithm]() | | [hw 4]() |
+|04/15| [Matching: Blossom algorithm]() | | [quiz 10]() |
+|04/20| [Matching: Hopcroft–Karp algorithm]() | ||
 |04/22| [Intractability]()  | ||
 |04/27| [Review session]() | | |
 |05/04| **Final exam** | ||
