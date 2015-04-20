@@ -25,10 +25,10 @@
 |04/01| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  | [quiz 8](Shortest-Path#quiz) |
 |04/06| [Network flow: Ford-Fulkerson](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) |  |
 |04/08| [Network flow: min-max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 9](Network-Flow)|
-|04/13| [Simplex algorithm]() | | [hw 4](Homewokrk-4) |
-|04/15| [Matching: Blossom algorithm]() | | [quiz 10]() |
-|04/20| [Matching: Hopcroft–Karp algorithm]() | ||
-|04/22| [Intractability]()  | ||
+|04/13| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | | [hw 4](Homewokrk-4) |
+|04/15| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | [quiz 10]() |
+|04/20| [Graph Matching]() | ||
+|04/22| [Matching: Blossom algorithm]()  | ||
 |04/27| [Review session]() | | |
 |05/04| **Final exam** | ||
 
