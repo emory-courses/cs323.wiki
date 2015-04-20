@@ -27,7 +27,7 @@
 |04/08| [Network flow: min-max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 9](Network-Flow)|
 |04/13| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | | [hw 4](Homewokrk-4) |
 |04/15| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | |  |
-|04/20| [Graph Matching]() | ||
+|04/20| [Graph Matching]() | | [Quiz](Graph-Matching#quiz) |
 |04/22| [Bipartite Graphs]()  | ||
 |04/27| [Review session]() | | |
 |05/04| **Final exam** | ||
