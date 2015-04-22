@@ -25,10 +25,10 @@
 |04/01| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  | [quiz 8](Shortest-Path#quiz) |
 |04/06| [Network flow: Ford-Fulkerson](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) |  |
 |04/08| [Network flow: min-max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 9](Network-Flow)|
-|04/13| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | | [hw 4](Homewokrk-4) |
+|04/13| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | [hw 4](Homewokrk-4) |
 |04/15| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | |  |
-|04/20| [Graph Matching]() | | [Quiz](Graph-Matching#quiz) |
-|04/22| [Bipartite Graphs]()  | ||
+|04/20| [Graph Matching: Blossom Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [Quiz](Graph-Matching#quiz) |
+|04/22| [Graph Matching: Bipartite Graphs](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf)  | ||
 |04/27| [Review session]() | | |
 |05/04| **Final exam** | ||
 
