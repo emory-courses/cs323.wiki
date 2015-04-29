@@ -9,7 +9,7 @@
 |02/04| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [ex](Distribution-based-Sort) | [quiz 3](Distribution-based-Sort#quiz) |
 |02/09| [Binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) | [ex](Binary-Search-Trees) | |
 |02/11| [Balanced binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [ex](Balanced-Binary-Search-Trees) | [quiz 4](Balanced-Binary-Search-Trees#quiz), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz4.pdf) | 
-|02/16| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2.pdf), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2.pdf) |
+|02/16| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2.pdf) |
 |02/18| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  | [quiz 5](Dynamic-Programming#quiz), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz5.pdf) | 
 |02/23| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | | 
 |02/25| [Knapsack problem]() | ||
