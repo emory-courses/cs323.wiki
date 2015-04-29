@@ -8,28 +8,28 @@
 |02/02| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1](Homework-1), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw1.pdf) |
 |02/04| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [ex](Distribution-based-Sort) | [quiz 3](Distribution-based-Sort#quiz) |
 |02/09| [Binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) | [ex](Binary-Search-Trees) | |
-|02/11| [Balanced binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [ex](Balanced-Binary-Search-Trees) | [quiz 4](Balanced-Binary-Search-Trees#quiz) | 
-|02/16| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2.pdf) |
-|02/18| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  | [quiz 5](Dynamic-Programming#quiz) | 
+|02/11| [Balanced binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [ex](Balanced-Binary-Search-Trees) | [quiz 4](Balanced-Binary-Search-Trees#quiz), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz4.pdf) | 
+|02/16| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2.pdf), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2.pdf) |
+|02/18| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  | [quiz 5](Dynamic-Programming#quiz), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz5.pdf) | 
 |02/23| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | | 
 |02/25| [Knapsack problem]() | ||
-|03/02| [Review session]() | | [practice](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-14f.pdf) |
+|03/02| Review session | | [practice](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-14f.pdf) |
 |03/04| **Midterm exam** | ||
 |03/09| Spring break | | |
 |03/11| Spring break | | |
 |03/16| [Midterm review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15s-sol.pdf) | ||
-|03/18| [Minimum spanning trees: undirected](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | [ex](Minimum-Spanning-Trees)  | [quiz 6](Minimum-Spanning-Trees#quiz-6) |
+|03/18| [Minimum spanning trees: undirected](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | [ex](Minimum-Spanning-Trees)  | [quiz 6](Minimum-Spanning-Trees#quiz-6), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6.pdf) |
 |03/23| [Minimum spanning trees: proofs](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | |
-|03/25| [Minimum spanning trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_directed.pdf) | [ex](Minimum-Spanning-Trees) | [quiz 7](Minimum-Spanning-Trees#quiz-7) |
-|03/30| [Topological sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | | [hw 3](Homework-3) |
+|03/25| [Minimum spanning trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_directed.pdf) | [ex](Minimum-Spanning-Trees) | [quiz 7](Minimum-Spanning-Trees#quiz-7), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz7.pdf) |
+|03/30| [Topological sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | | [hw 3](Homework-3), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw3.pdf) |
 |04/01| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  | [quiz 8](Shortest-Path#quiz) |
 |04/06| [Network flow: Ford-Fulkerson](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) |  |
 |04/08| [Network flow: min-max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 9](Network-Flow)|
 |04/13| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | [hw 4](Homewokrk-4) |
 |04/15| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | |  |
-|04/20| [Graph Matching: Blossom Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [Quiz](Graph-Matching#quiz) |
+|04/20| [Graph Matching: Blossom Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) |
 |04/22| [Graph Matching: Bipartite Graphs](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf)  | ||
-|04/27| [Review session]() | | |
+|04/27| Review session | | [practice](http://mathcs.emory.edu/~choi/courses/cs323/exams/final-14f.pdf) |
 |05/04| **Final exam** | ||
 
 ## Video Tutorials ##
