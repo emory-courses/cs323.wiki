@@ -22,9 +22,9 @@
 |03/23| [Minimum spanning trees: proofs](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | |
 |03/25| [Minimum spanning trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_directed.pdf) | [ex](Minimum-Spanning-Trees) | [quiz 7](Minimum-Spanning-Trees#quiz-7), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz7.pdf) |
 |03/30| [Topological sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | | [hw 3](Homework-3), [sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw3.pdf) |
-|04/01| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  | [quiz 8](Shortest-Path#quiz) |
+|04/01| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  | [quiz 8](Shortest-Path#quiz), [sol](https://www.dropbox.com/s/juotss48419zbon/CS323_Quiz%208%20Report.pdf?dl=0) |
 |04/06| [Network flow: Ford-Fulkerson](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) |  |
-|04/08| [Network flow: min-max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 9](Network-Flow)|
+|04/08| [Network flow: min-max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 9](Network-Flow), [sol](https://www.dropbox.com/s/f6p5mhwbfxcr8ns/CS323_Quiz%209%20Report.pdf?dl=0)|
 |04/13| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | [hw 4](Homewokrk-4) |
 |04/15| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | |  |
 |04/20| [Graph Matching: Blossom Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) |
