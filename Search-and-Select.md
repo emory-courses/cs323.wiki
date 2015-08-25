@@ -60,7 +60,7 @@
 * Compare the speeds of `DumbSelect` and `SmartSelect` using:
  * [`SelectTest#compareSpeed()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/search/SelectTest.java).
 
-## Quiz
+## Exercise
 
 * Imagine that the following condition didn't exist in [`BinarySearch`](../tree/master/src/main/java/edu/emory/mathcs/cs323/search/BinarySearch.java) (lines 45-46).
 ```
