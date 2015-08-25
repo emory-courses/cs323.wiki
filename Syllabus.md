@@ -6,7 +6,7 @@
 ## Office Hours
 
 * [Jinho Choi](http://mathcs.emory.edu/~choi): TR 2:30 - 4pm, MSC E414.
-* [Bonggun Shin](https://bgshin.wordpress.com), [Henry Chen](http://yuhsinchen.info): Fri 3 - 6pm, MSC E308A.
+* [Bonggun Shin](https://bgshin.wordpress.com), [Henry Chen](http://yuhsinchen.info): Fri 4 - 6pm, MSC E308A.
 
 ## Textbook
 
