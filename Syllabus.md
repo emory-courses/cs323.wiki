@@ -1,12 +1,12 @@
 ## General
 
-* Class hours and location: MW 11:30 - 12:45, MSC W201.
+* Class hours and location: MW 2:30 - 3:45pm, MSC W201.
 * Prerequisites: CS 171 and CS 224.
 
 ## Office Hours
 
-* [Jinho Choi](http://mathcs.emory.edu/~choi): TR 1 - 3pm, MSC E414.
-* [Henry Chen](http://yuhsinchen.info), Alex Lutz: Fri 3 - 6pm, MSC E308A.
+* [Jinho Choi](http://mathcs.emory.edu/~choi): TR 2:30 - 4pm, MSC E414.
+* [Bonggun Shin](https://bgshin.wordpress.com), [Henry Chen](http://yuhsinchen.info): Fri 3 - 6pm, MSC E308A.
 
 ## Textbook
 
