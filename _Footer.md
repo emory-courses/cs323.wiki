@@ -1,1 +1,1 @@
-&copy;2014 [Emory University](http://emory.edu)
+Copyright &copy; 2015 [Emory University](http://mathcs.emory.edu) - All Rights Reserved.
