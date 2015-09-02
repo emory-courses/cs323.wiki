@@ -55,4 +55,4 @@
 * Create a class `LastnameHeap` under `queue` (e.g., `ChoiHeap`).
  * Extend the `AbstractPriorityQueue` class.
 * Override the `add`, `removeMax`, and `size` methods such that each node takes 3 children instead of 2 (so it becomes a ternary instead of binary tree). You code should look very similar to [`BinaryHeap`](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue/BinaryHeap.java).
-* Put `TernaryHeap.java` under cs323/quiz1.
+* Put `TernaryHeap.java` under `cs323/quiz1`.
