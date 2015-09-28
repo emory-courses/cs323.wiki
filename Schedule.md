@@ -8,10 +8,10 @@
 |09/14| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1](Homework-1) |
 |09/16| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [ex](Distribution-based-Sort) | [quiz 3](Distribution-based-Sort#quiz) |
 |09/21| [Binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) | [ex](Binary-Search-Trees) | |
-|09/23| [Balanced binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [ex](Balanced-Binary-Search-Trees) | [quiz 4](Balanced-Binary-Search-Trees#quiz) | 
-|09/28| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2) |
-|09/30| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  | [quiz 5](Dynamic-Programming#quiz) | 
-|10/05| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | | 
+|09/23| [Balanced binary search trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [ex](Balanced-Binary-Search-Trees) |  | 
+|09/28| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2), [quiz 4](Balanced-Binary-Search-Trees#quiz) |
+|09/30| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  |  | 
+|10/05| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | [quiz 5](Dynamic-Programming#quiz) | 
 |10/07| [Knapsack problem]() | ||
 |10/12| Fall break | | |
 |10/14| Review session | | |
