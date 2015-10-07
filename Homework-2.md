@@ -82,3 +82,5 @@ Pick:
 * If you are having trouble with implementing `pickCandidate`, take a look at [`Trie#put`](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie/Trie.java).
 * If there are more than one candidate with the same lengths, they should be sorted alphabetically.
 * You are not allowed to use any type of [Map](http://docs.oracle.com/javase/8/docs/api/java/util/Map.html) to store candidates for this homework.
+* Your program should be able to handle prefixes or candidates that do not exist in the dictionary.
+* All picked candidates must be treated as real words.
