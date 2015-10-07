@@ -84,3 +84,4 @@ Pick:
 * You are not allowed to use any type of [Map](http://docs.oracle.com/javase/8/docs/api/java/util/Map.html) to store candidates for this homework.
 * Your program should be able to handle prefixes or candidates that do not exist in the dictionary.
 * All picked candidates must be treated as real words.
+* Whitespaces are not allowed as input. You should trim all input strings.
