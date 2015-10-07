@@ -12,7 +12,7 @@
 |09/28| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2), [quiz 4](Balanced-Binary-Search-Trees#quiz) |
 |09/30| [Dynamic programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  |  | 
 |10/05| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | [quiz 5](Dynamic-Programming#quiz) | 
-|10/07| [Knapsack problem]() | ||
+|10/07| [Knapsack problem](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | ||
 |10/12| Fall break | | |
 |10/14| Review session | | |
 |10/19| **Midterm exam** | | |
