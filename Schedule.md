@@ -14,7 +14,7 @@
 |10/05| [Longest common subsequences](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | | [quiz 5](Dynamic-Programming#quiz) | 
 |10/07| [Knapsack problem](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | ||
 |10/12| Fall break | | |
-|10/14| Review session | | |
+|10/14| [Review session](#previous-exams) | | |
 |10/19| **Midterm exam** | | |
 |10/21| [Midterm review]() | ||
 |10/26| [Minimum spanning trees: single](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | [ex](Minimum-Spanning-Trees)  | [quiz 6](Minimum-Spanning-Trees#quiz-6) |
