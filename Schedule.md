@@ -16,15 +16,15 @@
 |10/12| Fall break | | |
 |10/14| [Review session](#previous-exams) | | |
 |10/19| **Midterm exam** | | |
-|10/21| [Midterm review]() | ||
-|10/26| [Minimum spanning trees: single](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | [ex](Minimum-Spanning-Trees)  | [quiz 6](Minimum-Spanning-Trees#quiz-6) |
-|10/28| [Minimum spanning trees: single](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | |
-|11/02| [Minimum spanning trees: all]() | [ex](Minimum-Spanning-Trees) | [quiz 7](Minimum-Spanning-Trees#quiz-7) |
-|11/04| [Minimum spanning trees: all]() | | [hw 3](Homework-3) |
-|11/09| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  | [quiz 8](Shortest-Path#quiz) |
-|11/11| [Network flow: Ford-Fulkerson](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) |  |
-|11/16| [Network flow: Min-Max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 9](Network-Flow) |
-|11/18| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | [hw 4](Homewokrk-4) |
+|10/21| [Midterm review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15f-dist.pdf) | ||
+|10/26| [Pseudo-code design]() | | |
+|10/28| [Minimum spanning trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | [ex](Minimum-Spanning-Trees)  | [quiz 6](Minimum-Spanning-Trees#quiz-6) |
+|11/02| [Minimum spanning trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | [hw 3](Homework-3) |
+|11/04| [Minimum spanning trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_directed.pdf) | | [quiz 7](Minimum-Spanning-Trees#quiz-7) |
+|11/09| [Network flow: Ford-Fulkerson](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) |  |
+|11/11| [Network flow: Min-Max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 8](Network-Flow) |
+|11/16| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | |
+|11/18| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  | [hw 4](Homewokrk-4), [quiz 9](Shortest-Path#quiz) |
 |11/23| Thanksgiving recess | |  |
 |11/25| [Graph Matching: Blossom Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) |
 |11/30| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | |  |
