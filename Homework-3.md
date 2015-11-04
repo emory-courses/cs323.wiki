@@ -1,6 +1,13 @@
-## Minimum spanning trees
+# Word Clustering
 
-* Create a class `MSTLastname` (e.g., `MSTChoi`) that implements the [`MSTAll`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/span/MSTAll.java) interface.
+Your task is to apply minimum spanning tree algorithms to cluster similar words together in vector space.  Here are the steps to follow.
+
+## Preparation
+* Download [word vectors](http://www.mathcs.emory.edu/~choi/courses/cs323/dat/word_vectors.txt).
+* Download the [`MSTWord.java`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/span/MSTWord.java) and rename it to `MSTLastname` (e.g., `MSTChoi`).
+
+
+* Create a class `MSTLastname` (e.g., `MSTChoi`)  [`MSTAll`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/span/MSTWord.java) interface.
 * Override the `getMinimumSpanningTrees` method in `MSTLastname`.
  * Pick either [Prim's](http://en.wikipedia.org/wiki/Prim's_algorithm) or [Kruskal's](http://en.wikipedia.org/wiki/Kruskal's_algorithm) algorithm for finding minimum spanning trees.
  * `@param graph` an undirected graph containing zero to many spanning trees.
