@@ -28,8 +28,9 @@
 |11/23| [Graph Matching: Blossom Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) | |  |
 |11/25| Thanksgiving recess |
 |11/30| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | |  |
-|12/02| Review session | | |
-|12/07| **Final exam** | ||
+|12/02| Something hard and interesting | | |
+|12/07| Review session | ||
+|12/16| **Final exam** | ||
 
 ## Previous Exams ##
 
