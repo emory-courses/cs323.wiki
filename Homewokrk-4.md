@@ -38,7 +38,6 @@ Here are the steps to follow:
 
 * Submit `SPWikiLastname.java`.
 * Submit a report including your findings (e.g., shortest paths between 10 Wikipedia articles).
-* If you are doing the extra credit, submit multiple `word_vector.dot` files for all spanning trees.
 
 ## Resources
 * [Six Degrees of Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Six_degrees_of_Wikipedia).
