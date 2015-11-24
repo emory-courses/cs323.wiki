@@ -25,7 +25,7 @@
 |11/11| [Network flow: Min-Max theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | |[quiz 8](Network-Flow) |
 |11/16| [Simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | |
 |11/18| [Shorted path algorithms](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) |  |  |
-|11/23| ACM programming contest | | [hw 4](Homewokrk-4), [quiz 9](Shortest-Path#quiz) | |  |
+|11/23| ACM programming contest | | [hw 4](Homework-4), [quiz 9](Shortest-Path#quiz) | |  |
 |11/25| Thanksgiving recess |
 |11/30| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | |  |
 |12/02| [Graph Matching: Blossom Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
