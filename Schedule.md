@@ -28,7 +28,7 @@
 |11/23| ACM programming contest | | [hw 4](Homework-4), [quiz 9](Shortest-Path#quiz) | |  |
 |11/25| Thanksgiving recess |
 |11/30| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | |  |
-|12/02| [Graph Matching: Blossom Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
+|12/02| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf), [Topological sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | | |
 |12/07| Review session | ||
 |12/16| **Final exam** | ||
 
