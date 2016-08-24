@@ -1,24 +1,6 @@
-## Search Interface
-
-* Create a package [`search`](../tree/master/src/main/java/edu/emory/mathcs/cs323/search).
-* Create an interface [`ISearch`](../tree/master/src/main/java/edu/emory/mathcs/cs323/search/ISearch.java) under `search`.
- * Make a generic type `T extends`[`Comparable<T>`](http://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html).
-* Declare an abstract method `search`.
- * `@param list` a list containing zero to many keys.
- * `@param key` a key to be searched.
- * `@return` the index of the key in the list if exists; otherwise, a negative integer.
-
-## Linear and Binary Search
-
-* Create classes [`LinearSearch`](../tree/master/src/main/java/edu/emory/mathcs/cs323/search/LinearSearch.java) and [`BinarySearch`](../tree/master/src/main/java/edu/emory/mathcs/cs323/search/BinarySearch.java) under `search`.
- * Implement `ISearch`.
- * Make a generic type `T extends`[`Comparable<T>`].
-* Override the `search` method in each class for [linear](http://en.wikipedia.org/wiki/Linear_search) and [binary](http://en.wikipedia.org/wiki/Binary_search_algorithm) search.
- * For binary search, assume that the input list is sorted in ascending order.
-
 ## Select Abstract Class
 
-* Create a package [`select`](../tree/master/src/main/java/edu/emory/mathcs/cs323/select).
+* Create a package [`edu.emory.mathcs.cs323.select`](../tree/master/src/main/java/edu/emory/mathcs/cs323/select).
 * Create an abstract class [`AbstractSelect`](../tree/master/src/main/java/edu/emory/mathcs/cs323/select/AbstractSelect.java) under `select`.
  * Make a generic type `T extends`[`Comparable<T>`](http://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html).
 * Declare an abstract method `select`.
