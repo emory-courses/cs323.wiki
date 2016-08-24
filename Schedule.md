@@ -1,8 +1,8 @@
 || Topics | | Assignments |
 |:---:|---|---|---|
-|08/24| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf) | [ex](Getting-Started) | [quiz 0](Getting-Started#quiz) |
-|08/29| [Search and select](http://mathcs.emory.edu/~choi/courses/cs323/slides/search_and_select.pdf) | [ex](Search-and-Select) ||
-|08/31| [Priority queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [ex](Priority-Queues) | [quiz 1](Priority-queues#quiz) |
+|08/24| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf), [Search](http://mathcs.emory.edu/~choi/courses/cs323/slides/search.pdf) | [ex](Getting-Started), [ex](Search) | [quiz 0](Getting-Started#quiz) |
+|08/29| [Priority queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [ex](Priority-Queues) | [quiz 1](Priority-queues#quiz) |
+|08/31| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [ex](Comparison-based-Sort) | [quiz 2](Comparison-based-Sort#quiz) |
 |09/05| Labor day | | |
 |09/07| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [ex](Comparison-based-Sort) | [quiz 2](Comparison-based-Sort#quiz) |
 |09/12| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1](Homework-1) |
