@@ -43,16 +43,3 @@ public void getMiddleIndexTest()
 ```
 * Run the test by choosing `Run -> Run`.
 * If you see a green bar, your test is passed.
-
-## Quiz
-
-* Login to `lab0z.mathcs.emory.edu`.
-* Create a directory `quiz0` under the `cs323` directory.
-* Put `MathUtils.java` and `MathUtilsTest.java` under `cs323/quiz0`.
-* If you are using a Windows machine with no command-line tools:
- * Use an FTP client (e.g., [FileZilla](https://filezilla-project.org)) to upload your files.
-* If you are using a Mac/Linux machine:
- * Run the following command (replace `yourID` with your `mathcs` ID).
-```
-rsync -avc MathUtils.java MathUtilsTest.java yourID@lab0z.mathcs.emory.edu:~yourID/cs323/quiz0/
-```
