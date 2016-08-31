@@ -1,3 +1,8 @@
+## Reading
+
+* [Priority queue](https://en.wikipedia.org/wiki/Priority_queue).
+* [Binary heap](https://en.wikipedia.org/wiki/Binary_heap).
+
 ## Exercises
 
 * [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue).
