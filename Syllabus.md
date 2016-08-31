@@ -6,7 +6,7 @@
 ## Office Hours
 
 * [Jinho Choi](http://mathcs.emory.edu/~choi): MW 12 - 2pm, MSC E414.
-* [Henry Chen](http://yuhsinchen.info), Ethan Zhou: Fri 4 - 6pm, MSC E308A.
+* [Henry Chen](http://yuhsinchen.info), Ethan Zhou: Fri 5 - 7pm, MSC E308A.
 
 ## Textbook
 
