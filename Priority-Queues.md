@@ -1,7 +1,7 @@
 ## Exercises
 
-* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue)
-* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/queue)
+* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue).
+* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/queue).
 
 ## Quiz
 
