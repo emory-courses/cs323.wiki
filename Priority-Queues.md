@@ -1,3 +1,8 @@
+## Exercises
+
+* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue)
+* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/queue)
+
 ## Abstract Priority Queue
 
 * Create a package [`cs323.queue`](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue).
