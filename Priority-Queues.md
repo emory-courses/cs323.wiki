@@ -3,7 +3,7 @@
 * [Priority queue](https://en.wikipedia.org/wiki/Priority_queue).
 * [Binary heap](https://en.wikipedia.org/wiki/Binary_heap).
 
-## Exercises
+## Exercise
 
 * [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/queue).
 * [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/queue).
