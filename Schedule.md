@@ -2,7 +2,7 @@
 |:---:|---|---|---|
 |08/24| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf) | [ex](Getting-Started) | [quiz 0](https://canvas.emory.edu/courses/18911/quizzes/3140) |
 |08/29| [Priority Queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues_ext.pdf) | [ex](Priority-Queues), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) |  |
-|08/31| [Priority Queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues_ext.pdf) |  | [quiz 1](https://canvas.emory.edu/courses/18911/quizzes/3340) |
+|08/31| [Priority Queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues_ext.pdf) | [ex](Priority-Queues), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [quiz 1](https://canvas.emory.edu/courses/18911/quizzes/3340) |
 |09/05| Labor Day | | |
 |09/07| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [ex](Comparison-based-Sort) | [quiz 2](https://canvas.emory.edu/courses/18911/quizzes/3340) |
 |09/12| [Sort: divide and conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Divide-and-Conquer-Sort) | [hw 1]() |
