@@ -2,8 +2,8 @@
 
 * [Selection sort](https://en.wikipedia.org/wiki/Selection_sort).
 * [Insertion sort](https://en.wikipedia.org/wiki/Insertion_sort).
-* [Heapsort](https://en.wikipedia.org/wiki/Heapsort).
-* [Shellsort](https://en.wikipedia.org/wiki/Shellsort).
+* [Heap sort](https://en.wikipedia.org/wiki/Heapsort).
+* [Shell sort](https://en.wikipedia.org/wiki/Shellsort).
 
 ## Exercise
 
