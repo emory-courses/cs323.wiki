@@ -7,10 +7,10 @@
 |09/07| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [ex](Comparison-based-Sort) | [quiz 2](https://canvas.emory.edu/courses/18911/quizzes/3340) |
 |09/12| [Sort: divide & conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [ex](Comparison-based-Sort) | [hw 1]() |
 |09/14| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [ex](Distribution-based-Sort) | [quiz 3]() |
-|09/19| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) | [ex](Binary-Search-Trees) |  |
-|09/21| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [ex](Balanced-Binary-Search-Trees) | [quiz 4]() | 
+|09/19| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) |  |  |
+|09/21| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) |  | [quiz 4]() | 
 |09/26| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2) |
-|09/28| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [ex](Dynamic-Programming)  | [quiz 5]() | 
+|09/28| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) |  | [quiz 5]() | 
 |10/03| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | |  | 
 |10/05| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | | [quiz 6]() |
 |10/10| Fall Break | | |
@@ -18,10 +18,10 @@
 |10/17| **Midterm Exam** | | |
 |10/19| [Midterm Review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15f-dist.pdf) | ||
 |10/24| [Disjoint Set]() |  | [quiz 7]()  |
-|10/26| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | [ex](Minimum-Spanning-Trees)  |  |
-|10/31| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | [quiz 8](Minimum-Spanning-Trees#quiz-6), [hw 3](Homework-3) |
-|11/02| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) |  |
-|11/07| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow) | [quiz 9](Network-Flow) |
+|10/26| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) |  |  |
+|10/31| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | [hw 3](Homework-3) |
+|11/02| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  |  |
+|11/07| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  | [quiz 9](Network-Flow) |
 |11/09| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | | |
 |11/14| [Simplex Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | [quiz 10](), [hw 4]() |
 |11/16| [Topological Sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) |  |  |
