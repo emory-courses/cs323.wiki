@@ -1,19 +1,17 @@
-## Binary Node
+## Reading
 
-* Create a package [`cs323.tree`](../tree/master/src/main/java/edu/emory/mathcs/cs323/tree).
-* Download the [`AbstractBinaryNode`](../tree/master/src/main/java/edu/emory/mathcs/cs323/tree/AbstractBinaryNode.java) class and put it under the `tree` package.
-* Create a class [`BinaryNode`](../tree/master/src/main/java/edu/emory/mathcs/cs323/tree/BinaryNode.java) under the `tree` package.
- * Inherit the `AbstractBinaryNode` class.
- * Make a generic type `T extends`[`Comparable<T>`](http://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html).
-* Define a constructor.
- * `@param key` the key of this node.
+* [Binary search tree](https://en.wikipedia.org/wiki/Binary_search_tree).
+* [AVL tree](https://en.wikipedia.org/wiki/AVL_tree).
+* [Red-Black tree](https://en.wikipedia.org/wiki/Red–black_tree).
 
-## Binary Search Tree
+## Exercise
 
-* Download the [`AbstractBinarySearchTree`](../tree/master/src/main/java/edu/emory/mathcs/cs323/tree/AbstractBinarySearchTree.java) class and put it under the `tree` package.
-* Create a class [`BinarySearchTree`](../tree/master/src/main/java/edu/emory/mathcs/cs323/tree/BinarySearchTree.java) under the `tree` package.
- * Inherit the `AbstractBinarySearchTree` class.
- * Make a generic type `T extends`[`Comparable<T>`](http://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html).
-* Override the `createNode` method.
-  * `@param key` the key of this node.
-  * `@return` a [`BinaryNode`](../tree/master/src/main/java/edu/emory/mathcs/cs323/tree/BinaryNode.java) with the specific key.
+* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/tree).
+* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/tree).
+
+## Quiz
+
+* Create a class `MSDRadixSort` under [`edu.emory.mathcs.cs323.distribution`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/distribution) extending [`BucketSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/distribution/BucketSort.java).
+* `MSDRadixSort` must sort the most significant digit first, the 2nd most significant digit next, and so on. Feel free to use the code in [`LSDRadixSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/distribution/LSDRadixSort.java).
+* Run the [unit test](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java) and make sure your sorting algorithms perform accurately.
+* Compare the speed between `LSDRadixSort` and `MSDRadixSort` using the [unit test](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java). Write a report about the speed comparison and save it as `quiz3.pdf`.
