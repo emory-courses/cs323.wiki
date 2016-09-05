@@ -1,9 +1,9 @@
 ## Reading
 
-* [Merge sort](https://en.wikipedia.org/wiki/Merge_sort).
-* [Quick sort](https://en.wikipedia.org/wiki/Quicksort).
-* [Tim sort](https://en.wikipedia.org/wiki/Timsort).
-* [Intro sort](https://en.wikipedia.org/wiki/Introsort).
+* [MergeSort](https://en.wikipedia.org/wiki/Merge_sort).
+* [QuickSort](https://en.wikipedia.org/wiki/Quicksort).
+* [IntroSort](https://en.wikipedia.org/wiki/Introsort).
+* [TimSort](https://en.wikipedia.org/wiki/Timsort).
 
 ## Exercise
 
