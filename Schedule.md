@@ -6,7 +6,7 @@
 |09/05| Labor Day | | |
 |09/07| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort_ext.pdf) | [ex](Comparison-based-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [quiz 2](https://canvas.emory.edu/courses/18911/quizzes/3410) |
 |09/12| [Sort: divide and conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort_ext.pdf) | [ex](Divide-and-Conquer-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [hw 1]() |
-|09/14| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [ex](Distribution-based-Sort) | [quiz 3]() |
+|09/14| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort_ext.pdf) | [ex](Distribution-based-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [quiz 3](https://canvas.emory.edu/courses/18911/quizzes/3412) |
 |09/19| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) |  |  |
 |09/21| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) |  | [quiz 4]() | 
 |09/26| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | | [hw 2](Homework-2) |
