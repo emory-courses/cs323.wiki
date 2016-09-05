@@ -19,7 +19,7 @@
 |10/19| [Midterm Review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15f-dist.pdf) | ||
 |10/24| [Disjoint Set]() |  | [quiz 7]()  |
 |10/26| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) |  |  |
-|10/31| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | [hw 3](Homework-3) |
+|10/31| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | [quiz 8](), [hw 3](Homework-3) |
 |11/02| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  |  |
 |11/07| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  | [quiz 9](Network-Flow) |
 |11/09| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | | |
