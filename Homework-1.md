@@ -23,15 +23,14 @@ Each row in the input array has one of the following properties:
 * Mostly sorted in descending order (e.g., the 4th row).
 * Randomly distributed (e.g., the 5th row).
 
-Perhaps, the easiest way is to merge all rows in the input array into an 1D-array then sort it. This code is provided to establish the baseline: [`HybridSortChoi`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/hybridsort/HybridSortChoi.java). Your goal is to design a sorting mechanism that gives a noticeable speed-up over the baseline.
+Perhaps, the easiest way is to merge all rows in the input array into an 1D-array then sort it. The implementation of this strategy is provided to establish the baseline: [`HybridSortChoi`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/hybridsort/HybridSortChoi.java). Your goal is to design a sorting mechanism that gives a noticeable speed-up over this baseline.
 
 ## Task
 
 * Create a class `HybridSortLastname` (e.g., `HybridSortChoi`) implementing the interface [`HybridSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/hybridsort/HybridSort.java) under the package [`hybridsort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/hybridsort/).
-* Override the `sort` method and test your program for accuracy and speed using [`HybridSortTest`](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/hybridsort/HybridSortTest.java). Try input arrays of your own; you are responsible for the robustness of your program.
-* Write a report describing your logic about the mechanism and the speed comparison against the baseline. Save your report as `hw2.pdf`.
+* Override the `sort` method and test your program for accuracy and speed using [`HybridSortTest`](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/hybridsort/HybridSortTest.java). Try different input arrays; you are responsible for the robustness of your program. Also, try different configurations for the speed comparison (e.g., row size, column size, shuffle ratio).
+* Write a report describing the logic behind your mechanism and the speed comparison against the baseline. Save your report as `hw2.pdf`.
 
 ## Note
 
-* Cannot use the built sort methods.
-* 
+* You are not allowed to use any of the java built-in sorting methods.
