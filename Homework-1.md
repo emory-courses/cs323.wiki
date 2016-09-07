@@ -1,30 +1,37 @@
-## Tim Sort
+## Hybrid Sort
 
-[Mergesort](http://en.wikipedia.org/wiki/Quicksort) gives good average and worst-case complexities, O(*n log n*), but is slower than Insertion sort for the best-case. [Timesort](https://en.wikipedia.org/wiki/Timsort) is a hybrid between Mergesort and Insertion sort that takes advantages of both algorithms.  Here is the idea behind Timsort.
-* Start performing Mergesort on the input list.
-* For each partition, check if the size of the partition is smaller or equal to 64.
- * If it is, stop Mergesort and start performing Insertion sort.
- * If it is not, keep performing Mergesort.
+Your task is to write a program that sorts a 2D-array of comparable keys into an 1D-array where all the keys are sorted in ascending order. Here is a sample input to your program:
 
-## Task 1 - TimSort
+```
+Integer[][] input = {{0,  1,  2,  3},
+                     {7,  6,  5,  4},
+                     {0,  3,  1,  2},
+                     {4,  7,  6,  5},
+                     {9,  8, 11, 10}};
+```
 
-* Create two classes `LastnameTimSort1` and `LastnameTimSort2` under [`sort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort).
- * Extend the [`AbstractSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/AbstractSort.java) class.
-* Define the `sort` method in `LastnameTimSort1` implementing the [Timesort](https://en.wikipedia.org/wiki/Timsort) algorithm using Insertion sort.
-* Define the `sort` method in `LastnameTimSort2` implementing the [Timesort](https://en.wikipedia.org/wiki/Timsort) algorithm using Shell sort.
-* Ensure your program runs correctly.  I'll perform several unit tests to assess the correctness of your program.
-* [`MergeSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/MergeSort.java), [`InsertionSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/InsertionSort.java), [`ShellSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/ShellSort.java).
+Here is the expected output given the sample input:
 
-## Task 2 - Speed Comparison
+```
+[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 10, 11]
+```
 
-* Create lists of 100, 200, ..., 1000 random comparable keys, keys in ascending order, and keys in descending order (you will end up creating `10*3 = 30` lists).
-* For `MergeSort`, `LastnameTimSort1`, and `LastnameTimSort2`:
- * Measure the time it takes to sort all keys in each list.
- * Repeat this procedure 1K times, and sum the times for each algorithm.
-* [`SortTest#compareSpeeds()`](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/SortTest.java).
+Each row in the input array has one of the following properties:
+* Sorted in ascending order (e.g., the 1st row).
+* Sorted in descending order (e.g., the 2nd row).
+* Mostly sorted in ascending order (e.g., the 3rd row).
+* Mostly sorted in descending order (e.g., the 4th row).
+* Randomly distributed (e.g., the 5th row).
 
-## Task 3 - Report
+Perhaps, the easiest way is to merge all rows in the input array into an 1D-array then sort it. This code is provided to establish the baseline: [`HybridSortChoi`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/hybridsort/HybridSortChoi.java). Your goal is to design a sorting mechanism that gives a noticeable speed-up over the baseline.
 
-* Explain briefly about your implementation of `TimSort`.
-* Create tables and charts showing the speed comparisons with respect to the nature of the lists and their sizes.
-* Write analysis of the speed comparisons given different conditions.
+## Task
+
+* Create a class `HybridSortLastname` (e.g., `HybridSortChoi`) implementing the interface [`HybridSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/hybridsort/HybridSort.java) under the package [`hybridsort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/sort/hybridsort/).
+* Override the `sort` method and test your program for accuracy and speed using [`HybridSortTest`](../tree/master/src/test/java/edu/emory/mathcs/cs323/sort/hybridsort/HybridSortTest.java). Try input arrays of your own; you are responsible for the robustness of your program.
+* Write a report describing your logic about the mechanism and the speed comparison against the baseline. Save your report as `hw2.pdf`.
+
+## Note
+
+* Cannot use the built sort methods.
+* 
