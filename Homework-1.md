@@ -34,3 +34,4 @@ Perhaps, the easiest way is to merge all rows in the input array into an 1D-arra
 ## Note
 
 * You are not allowed to use any of the java built-in sorting methods.
+* There can be any arbitrary number of rows in the input array, where each row meets any of the 5 conditions above.
