@@ -9,3 +9,10 @@
 
 * [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic).
 * [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/dynamic).
+
+## Quiz
+
+* For each k, how many times are the following methods called recursively?
+ * [`RHanoi#solve(List<String> int, char, char, char)`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/RHanoi.java).
+ * [`DHanoi#solve(List<String>, int, char, char, char, Map<String,int[]>)`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/DHanoi.java).
+* Is there any clear pattern between k and the number of the method calls in each class?  Explain the pattern if there is one.
