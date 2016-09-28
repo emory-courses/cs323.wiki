@@ -16,3 +16,4 @@
  * [`RHanoi#solve(List<String> int, char, char, char)`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/RHanoi.java).
  * [`DHanoi#solve(List<String>, int, char, char, char, Map<String,int[]>)`](../tree/master/src/main/java/edu/emory/mathcs/cs323/dynamic/hanoi/DHanoi.java).
 * Is there any clear pattern between k and the number of the method calls in each class?  Explain the pattern if there is one.
+* Write a report about your findings and save it as quiz5.pdf.
