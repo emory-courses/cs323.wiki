@@ -10,7 +10,7 @@
 |09/19| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees_ext.pdf) | [ex](Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) |  |
 |09/21| [Binary Search Trees: balanced](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees_ext.pdf) | [ex](Balanced-Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [quiz 4](https://canvas.emory.edu/courses/18911/quizzes/3413) | 
 |09/26| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie_ext.pdf) | [ex](Trie), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | [hw 2](https://canvas.emory.edu/courses/18911/assignments/14561) |
-|09/28| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming_ext.pdf) | [ex](Dynamic-Programming), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [quiz 5]() | 
+|09/28| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming_ext.pdf) | [ex](Dynamic-Programming), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [quiz 5](https://canvas.emory.edu/courses/18911/quizzes/3957) | 
 |10/03| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | |  | 
 |10/05| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | | [quiz 6]() |
 |10/10| Fall Break | | |
