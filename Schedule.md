@@ -12,7 +12,7 @@
 |09/26| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie_ext.pdf) | [ex](Trie), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | [hw 2](https://canvas.emory.edu/courses/18911/assignments/14561) |
 |09/28| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming_ext.pdf) | [ex](Dynamic-Programming), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [quiz 5](https://canvas.emory.edu/courses/18911/quizzes/3957) | 
 |10/03| [Longest Common Subsequence](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | [ex](Longest-Common-Subsequence), [pdf]() |  | 
-|10/05| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | | [quiz 6]() |
+|10/05| [Knapsack Problem](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | | [quiz 6]() |
 |10/10| Fall Break | | |
 |10/12| [Review Session](#previous-exams) | | |
 |10/17| **Midterm Exam** | | |
