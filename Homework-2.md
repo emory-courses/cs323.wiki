@@ -46,7 +46,7 @@ Pick:
 
 1. Download the [dictionary file](http://mathcs.emory.edu/~choi/courses/cs323/dat/dict.txt) containing a list of English words.
 1. Create a class called `LastNameAutocomplete` (e.g., `ChoiAutocomplete`).
- * This class extends [`Trie`](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie/Trie.java) and implements [`IAutocomplete`](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie/autocomplete/IAutocomplete.java).
+ * This class extends [`Trie`](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie/Trie.java) and implements [`IAutocomplete`](../tree/master/src/main/java/edu/emory/mathcs/cs323/hw/autocomplete/IAutocomplete.java).
 1. Store all words from the dictionary file to `LastNameAutocomplete`.
  * The value type is a collection of strings (e.g., `List<String>`).
 1. Get a prefix from the standard input and print 20 candidates matching the prefix if exists.  The most recently selected candidate should appear at the top, the 2nd most recently selected candidate should appear at the 2nd, and so on.  The rest of the candidate list should be filled with the shortest words matching the prefix. Make sure the same candidate does not appear more than once.
@@ -58,7 +58,7 @@ Pick:
  * `@param prefix` the prefix.
  * `@param candidate` the selected candidate for the prefix.
 1. Keep repeating 3 and 4.
-* [`RunAutocomplete`](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie/autocomplete/RunAutocomplete.java), [`DummyAutocomplete`](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie/autocomplete/DummyAutocomplete.java)
+* [`RunAutocomplete`](../tree/master/src/main/java/edu/emory/mathcs/cs323/hw/autocomplete/RunAutocomplete.java), [`DummyAutocomplete`](../tree/master/src/main/java/edu/emory/mathcs/cs323/hw/autocomplete/DummyAutocomplete.java)
 
 ## Extra credit
 
