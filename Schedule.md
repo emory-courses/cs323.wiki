@@ -2,40 +2,40 @@
 |:---:|---|---|---|
 |08/24| [Introduction](http://mathcs.emory.edu/~choi/courses/cs323/slides/introduction.pdf) | [ex](Getting-Started) | [quiz 0](https://canvas.emory.edu/courses/18911/quizzes/3140) |
 |08/29| [Priority Queues](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues_ext.pdf) | [ex](Priority-Queues), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) |  |
-|08/31| [Priority Queues: heap](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues_ext.pdf) | [ex](Priority-Queues), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [quiz 1](https://canvas.emory.edu/courses/18911/quizzes/3340) |
+|08/31| [Priority Queues: heap](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues_ext.pdf) | [ex](Priority-Queues), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [quiz 1](https://canvas.emory.edu/courses/18911/quizzes/3340), [quiz1_sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz1_sol.pdf) |
 |09/05| Labor Day | | |
-|09/07| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort_ext.pdf) | [ex](Comparison-based-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [quiz 2](https://canvas.emory.edu/courses/18911/quizzes/3410) |
-|09/12| [Sort: divide and conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort_ext.pdf) | [ex](Divide-and-Conquer-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [hw 1](Homework-1) |
-|09/14| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort_ext.pdf) | [ex](Distribution-based-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [quiz 3](https://canvas.emory.edu/courses/18911/quizzes/3412) |
+|09/07| [Sort: comparison-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort_ext.pdf) | [ex](Comparison-based-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [quiz 2](https://canvas.emory.edu/courses/18911/quizzes/3410), [quiz2_sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz2_sol.pdf) |
+|09/12| [Sort: divide and conquer](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort_ext.pdf) | [ex](Divide-and-Conquer-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [hw 1](Homework-1), [hw1_sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw1_sol.pdf) |
+|09/14| [Sort: distribution-based](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort_ext.pdf) | [ex](Distribution-based-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/distribution_based_sort.pdf) | [quiz 3](https://canvas.emory.edu/courses/18911/quizzes/3412), [quiz3_sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz3_sol.pdf) |
 |09/19| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees_ext.pdf) | [ex](Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) |  |
-|09/21| [Binary Search Trees: balanced](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees_ext.pdf) | [ex](Balanced-Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [quiz 4](https://canvas.emory.edu/courses/18911/quizzes/3413) | 
-|09/26| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie_ext.pdf) | [ex](Trie), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | [hw 2](https://canvas.emory.edu/courses/18911/assignments/14561) |
-|09/28| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming_ext.pdf) | [ex](Dynamic-Programming), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [quiz 5](https://canvas.emory.edu/courses/18911/quizzes/3957) | 
+|09/21| [Binary Search Trees: balanced](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees_ext.pdf) | [ex](Balanced-Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [quiz 4](https://canvas.emory.edu/courses/18911/quizzes/3413), [quiz4_sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz4_sol.pdf) | 
+|09/26| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie_ext.pdf) | [ex](Trie), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | [hw 2](https://canvas.emory.edu/courses/18911/assignments/14561), [hw2_sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2_sol.pdf) |
+|09/28| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming_ext.pdf) | [ex](Dynamic-Programming), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [quiz 5](https://canvas.emory.edu/courses/18911/quizzes/3957), [quiz5_sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz5_sol.pdf) | 
 |10/03| [Longest Common Subsequence](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | [ex](Longest-Common-Subsequence), [pdf]() |  | 
-|10/05| [Knapsack Problem](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | | [quiz 6]() |
+|10/05| [Knapsack Problem](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | | |
 |10/10| Fall Break | | |
 |10/12| [Review Session](#previous-exams) | | |
 |10/17| **Midterm Exam** | | |
 |10/19| [Midterm Review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15f-dist.pdf) | ||
-|10/24| [Disjoint Set]() |  | [quiz 7]()  |
+|10/24| [Disjoint Set]() |  | [quiz 6]()  |
 |10/26| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) |  |  |
-|10/31| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | [quiz 8](), [hw 3](Homework-3) |
+|10/31| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | [quiz 7](), [hw 3](Homework-3) |
 |11/02| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  |  |
-|11/07| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  | [quiz 9](Network-Flow) |
+|11/07| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  | [quiz 8](Network-Flow) |
 |11/09| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | | |
-|11/14| [Simplex Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | [quiz 10](), [hw 4]() |
+|11/14| [Simplex Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | [quiz 9](), [hw 4]() |
 |11/16| [Topological Sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) |  |  |
-|11/21| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | [quiz 11]() |
+|11/21| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | [quiz 10]() |
 |11/23| Thanksgiving Recess |
-|11/28| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 12]() |
+|11/28| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
 |11/30| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
 |12/05| [Review Session](#previous-exams) | ||
 |12/xx| **Final Exam** | ||
 
 ## Previous Exams ##
 
-* Midterm: [Fall'14](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-14f.pdf), [Spring'15](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15s.pdf).
-* Final: [Fall'14](http://mathcs.emory.edu/~choi/courses/cs323/exams/final-14f.pdf), [Spring'15](http://mathcs.emory.edu/~choi/courses/cs323/exams/final-15s.pdf).
+* Midterm: [Fall'14](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-14f.pdf), [Spring'15](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15s.pdf), [Fall'15](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15f.pdf).
+* Final: [Fall'14](http://mathcs.emory.edu/~choi/courses/cs323/exams/final-14f.pdf), [Spring'15](http://mathcs.emory.edu/~choi/courses/cs323/exams/final-15s.pdf), [Fall'15](http://mathcs.emory.edu/~choi/courses/cs323/exams/final-15f.pdf).
 
 ## Video Tutorials ##
 
