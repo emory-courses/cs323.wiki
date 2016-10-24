@@ -16,8 +16,8 @@
 |10/10| Fall Break | | |
 |10/12| [Review Session](#previous-exams) | | |
 |10/17| **Midterm Exam** | | |
-|10/19| [Midterm Review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-15f-dist.pdf) | ||
-|10/24| [Disjoint Set]() |  | [quiz 6]()  |
+|10/19| [Midterm Review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-16f-keys.pdf) | ||
+|10/24| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) |  | [quiz 6]()  |
 |10/26| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) |  |  |
 |10/31| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_tree_undirected.pdf) | | [quiz 7](), [hw 3](Homework-3) |
 |11/02| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  |  |
