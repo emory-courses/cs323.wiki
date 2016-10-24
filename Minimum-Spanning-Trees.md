@@ -1,5 +1,13 @@
 ## Spanning Tree
 
+* [Binary search tree](https://en.wikipedia.org/wiki/Binary_search_tree).
+
+## Exercise
+
+* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/tree).
+* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/tree).
+
+
 * Create a package [`cs323.graph`](https://github.com/emory-courses/cs323/tree/master/src/main/java/edu/emory/mathcs/cs323/graph).
 * Download the [`Graph`](https://github.com/emory-courses/cs323/blob/master/src/main/java/edu/emory/mathcs/cs323/graph/Graph.java) and [`Edge`](https://github.com/emory-courses/cs323/blob/master/src/main/java/edu/emory/mathcs/cs323/graph/Edge.java) classes and put it under `graph`.
 * Create a package [`cs323.graph.span`](https://github.com/emory-courses/cs323/tree/master/src/main/java/edu/emory/mathcs/cs323/graph/span).
