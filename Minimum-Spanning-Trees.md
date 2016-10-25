@@ -12,5 +12,5 @@
 
 ## Quiz
 
-* Give a graph where Prim's and Kruskal's algorithms generate different kinds of minimum spanning trees.  Explain how these trees are generated.  If you cannot find an example, explain why these algorithms always generate the same minimum spanning tree given any graph.
+* Provide a graph example for which Prim's and Kruskal's algorithms generate different kinds of minimum spanning trees.  Explain how these trees are generated.  If you cannot find an example, explain why these algorithms always generate the same minimum spanning tree given any graph.
 * Write a report about your findings and save it as `quiz6.pdf`.
