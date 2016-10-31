@@ -1,4 +1,8 @@
-## Minimum spanning trees
+## All Minimum Spanning Trees
+
+Your task is to write a program that find all minimum spanning trees given a graph.
+
+## Task
 
 * Create a class `MSTLastname` (e.g., `MSTChoi`) that implements the [`MSTAll`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/span/MSTAll.java) interface.
 * Override the `getMinimumSpanningTrees` method in `MSTLastname`.
@@ -6,10 +10,10 @@
  * `@param graph` an undirected graph containing zero to many spanning trees.
  * `@return` list of all minimum spanning trees.
 * Use the [`SpanningTree`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/span/SpanningTree.java), [`Graph`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/Graph.java), [`Edge`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/Edge.java) classes without modifying.
-* Submit `MSTLastname.java` and a report explaining your logic of generating all minimum spanning trees.
+* Write a report that explains your logic of generating all minimum spanning trees and save it as `hw3.pdf`.
 
 ## Notes
 
 * Test your code with graphs consisting of zero to many spanning trees.
 * Your output must include only minimum spanning trees.
-* Your output should not include redundant trees.  For example, if there are three vertices, 0, 1, and 2, {0 -> 1, 0 -> 2} is considered the same as {0 -> 1, 0 <- 2} or {0 <- 1, 0 -> 2} or {0 <-1, 0 <- 2}.
+* Your output should not include redundant trees.  For example, if there are three vertices, 0, 1, and 2, {`0 -> 1`, `0 -> 2`} is considered the same as {`0 -> 1`, `0 <- 2`} or {`0 <- 1`, `0 -> 2`} or {`0 <-1`, `0 <- 2`}.
