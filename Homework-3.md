@@ -11,6 +11,7 @@ Your task is to write a program that find all minimum spanning trees given a gra
  * `@return` list of all minimum spanning trees.
 * Use the [`SpanningTree`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/span/SpanningTree.java), [`Graph`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/Graph.java), [`Edge`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/Edge.java) classes without modifying.
 * Write a report that explains your logic of generating all minimum spanning trees and save it as `hw3.pdf`.
+* Submit `MSTLastname` and `hw3.pdf` to canvas: https://canvas.emory.edu/courses/18911/assignments/16886.
 
 ## Notes
 
