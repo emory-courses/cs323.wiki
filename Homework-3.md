@@ -1,4 +1,4 @@
-## Finding all minimum spanning trees
+## Finding All MSTs
 
 Your task is to write a program that find all minimum spanning trees given a graph.
 
