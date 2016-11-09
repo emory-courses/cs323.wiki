@@ -1,5 +1,6 @@
 ## Reading
 
+* [Disjoint set](https://en.wikipedia.org/wiki/Disjoint-set_data_structure).
 * [Minimum spanning tree](https://en.wikipedia.org/wiki/Minimum_spanning_tree).
 * [Prim's algorithm](https://en.wikipedia.org/wiki/Prim%27s_algorithm).
 * [Kruskal's algorithm](https://en.wikipedia.org/wiki/Kruskal%27s_algorithm).
