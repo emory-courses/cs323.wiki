@@ -3,7 +3,6 @@
 * [Minimum spanning tree](https://en.wikipedia.org/wiki/Minimum_spanning_tree).
 * [Prim's algorithm](https://en.wikipedia.org/wiki/Prim%27s_algorithm).
 * [Kruskal's algorithm](https://en.wikipedia.org/wiki/Kruskal%27s_algorithm).
-* [Chu/Liu/Edmonds' algorithm](https://en.wikipedia.org/wiki/Edmonds%27_algorithm).
 
 ## Exercise
 
