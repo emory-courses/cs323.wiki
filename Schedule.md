@@ -19,7 +19,7 @@
 |10/19| [Midterm Review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-16f-keys.pdf) | ||
 |10/24| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) | [quiz 6](https://canvas.emory.edu/courses/18911/assignments/16447)  |
 |10/26| [Minimum Spanning Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) |  |
-|10/31| [Minimum Spanning Trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed.pdf) | [quiz 7](Minimum-Spanning-Trees), [hw 3](Homework-3) |
+|10/31| [Minimum Spanning Trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed_ext.pdf) | [ex](Minimum-Spanning-Trees-Directed), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed.pdf) | [quiz 7](Minimum-Spanning-Trees-Directed#quiz), [hw 3](Homework-3) |
 |11/02| [Topological Sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) |  |  |
 |11/07| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) |  | [quiz 8](Network-Flow) |
 |11/09| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | | |
