@@ -21,14 +21,14 @@
 |10/26| [Minimum Spanning Trees: proofs](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) |  |
 |10/31| [Minimum Spanning Trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed_ext.pdf) | [ex](Minimum-Spanning-Trees-Directed), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed.pdf) | [quiz 7](Minimum-Spanning-Trees-Directed#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf)), [hw 3](Homework-3) |
 |11/02| [Topological Sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | [ex](Topological-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort_ext.pdf) |  |
-|11/07| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow_ext.pdf)  | [quiz 8](Network-Flow#quiz) |
-|11/09| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow_ext.pdf) | |
-|11/14| [Network Flow](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | | [quiz 9](), [hw 4]() |
-|11/16| [Simplex Algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) |  |  |
-|11/21| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | [quiz 10]() |
+|11/07| [Network Flow: ford-fulkerson algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow_ext.pdf)  |  |
+|11/09| [Network Flow: max-flow, min-cut theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow_ext.pdf) | [quiz 8](Network-Flow#quiz) |
+|11/14| [Network Flow: simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | [hw 4]() |
+|11/16| [Shortest Path](http://mathcs.emory.edu/~choi/courses/cs323/slides/shorted_path.pdf) | [ex](Shortest-Path) | [quiz 9](Shortest-Path#quiz) |
+|11/21| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
 |11/23| Thanksgiving Recess |
-|11/28| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
-|11/30| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
+|11/28| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10]() |
+|11/30| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | |
 |12/05| [Review Session](#previous-exams) | ||
 |12/xx| **Final Exam** | ||
 
