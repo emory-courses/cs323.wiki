@@ -13,3 +13,4 @@
 ## Quiz
 
 * Prove the maximum flow is equal to the minimum cut capacity.
+* Write a report that includes your proof and save it as `quiz8.pdf`. Submit your report to https://canvas.emory.edu/courses/18911/assignments/17541
