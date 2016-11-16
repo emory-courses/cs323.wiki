@@ -1,5 +1,10 @@
 ## Quiz
 
+* Prove the soundness of Dijkstra's algorithm using induction.
+* Write a report that includes your proof and save it as `quiz9.pdf`. Submit your report to https://canvas.emory.edu/courses/18911/assignments/18194
+
+### Proof by Induction
+
 * Let `S` be the set of all vertices on the shortest path found by [Dijkstra’s algorithm](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/path/Dijkstra.java).
 * Prove that the `distances[u]` is the minimum length between the vertex `u` and the target vertex `t`.
 * Base case
