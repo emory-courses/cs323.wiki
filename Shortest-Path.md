@@ -1,3 +1,14 @@
+## Reading
+
+* [Shortest path problem](https://en.wikipedia.org/wiki/Shortest_path_problem).
+* [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm).
+* [A* search algorithm](https://en.wikipedia.org/wiki/A*_search_algorithm).
+
+## Exercise
+
+* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/path).
+* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/graph/path).
+
 ## Quiz
 
 * Prove the soundness of Dijkstra's algorithm using induction.
