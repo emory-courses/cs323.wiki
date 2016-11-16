@@ -13,6 +13,12 @@ Your task is to write a program that find all minimum spanning trees given an un
 * Write a report that explains your logic of generating all minimum spanning trees and save it as `hw3.pdf`.
 * Compress `MSTLastname` and `hw3.pdf` into `hw3.zip` and submit it to canvas: https://canvas.emory.edu/courses/18911/assignments/16886.
 
+## Extra Credit
+
+* Create an interesting graph and submit both the source code (as in [MSTAllTest](../tree/master/src/test/java/edu/emory/mathcs/cs323/graph/span/MSTAllTest.java) and the diagram representing your graph (up to 1 point).
+* Submit two codes, one finding all minimum spanning trees using Prim's algorithm and the other using Kruskal's algorithm (up to 2 point).
+* Compress all source codes and necessary files to `hw3-ex.zip` and submit it to canvas: 
+
 ## Notes
 
 * Test your code with graphs consisting of zero to many spanning trees.
