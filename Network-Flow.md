@@ -3,6 +3,7 @@
 * [Network flow](https://en.wikipedia.org/wiki/Flow_network).
 * [Ford–Fulkerson algorithm](https://en.wikipedia.org/wiki/Ford–Fulkerson_algorithm).
 * [Max flow min cut theorem](https://en.wikipedia.org/wiki/Max-flow_min-cut_theorem).
+* [Simplex algorithm](https://en.wikipedia.org/wiki/Simplex_algorithm).
 
 ## Exercise
 
