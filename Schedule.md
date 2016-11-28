@@ -30,7 +30,7 @@
 |11/28| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) |
 |11/30| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
 |12/05| [Review Session](#previous-exams) | ||
-|12/xx| **Final Exam** | ||
+|12/12| **Final Exam**: 8am | ||
 
 ## Previous Exams ##
 
