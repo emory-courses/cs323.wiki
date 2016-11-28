@@ -25,10 +25,10 @@
 |11/09| [Network Flow: max-flow, min-cut theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow_ext.pdf) | [quiz 8](Network-Flow#quiz) |
 |11/14| [Network Flow: simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | |
 |11/16| [Shortest Path](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) | [ex](Shortest-Path), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path_ext.pdf) | [quiz 9](Shortest-Path#quiz), [hw 4](Homework-4) |
-|11/21| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
+|11/21| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | |
 |11/23| Thanksgiving Recess |
 |11/28| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10]() |
-|11/30| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | |
+|11/30| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
 |12/05| [Review Session](#previous-exams) | ||
 |12/xx| **Final Exam** | ||
 
