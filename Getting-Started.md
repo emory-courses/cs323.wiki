@@ -3,10 +3,10 @@
 * Download the latest version of JDK from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and install.
 * Make sure the version is 1.8.x or higher by typing `java -version` on a terminal.
 
-## Eclipse
+## IntelliJ
 
-* Download the latest version of Eclipse from [here](http://www.eclipse.org/downloads/) and install.
-* Launch Eclipse by double-clicking [the icon](http://www.eclipse.org/downloads/images/classic2.jpg).
+* Download the latest version of IntelliJ from [here](https://www.jetbrains.com/idea/download) and install.
+* Launch IntelliJ.
  * If it prompts to specify a working directory, keep the default one (`Workspace`).
  * If it shows a `Welcome` tab, close the tab.
 * Create a new project `CS323` by choosing `File -> New -> Java Project`.
