@@ -5,7 +5,7 @@
 
 ## IntelliJ
 
-* Download the latest version of IntelliJ from [here](https://www.jetbrains.com/idea/download) and install.
+* Download the community version of IntelliJ from [here](https://www.jetbrains.com/idea/download) and install.
 * Launch IntelliJ.
  * If it prompts to specify a working directory, keep the default one (`Workspace`).
  * If it shows a `Welcome` tab, close the tab.
