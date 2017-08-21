@@ -7,7 +7,7 @@
 
 * Download the latest version of [Eclipse](https://www.eclipse.org), and install.
 * Launch Eclipse:
-  * If it prompts to specify a working directory, keep the default one (Workspace).
+  * If it prompts to specify a working directory, keep the default one, `Workspace`.
   * If it shows a Welcome tab, close the tab.
 * Create a new project `CS323` by choosing `File -> New -> Java Project`.
 * Create a package `edu.emory.mathcs.cs323.utils` by right-clicking `[CS323] -> New -> Package`.
