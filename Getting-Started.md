@@ -30,7 +30,7 @@ static public void main(String[] args)
 ## JUnit Test
 
 * Right click on the `CS323` project and choose `Build Path -> Add Libraries`.
-* Choose `JUnit` and add `JUnit 4.
+* Choose `JUnit` and add `Unit 4`.
 * Create a class [`MathUtilsTest`](../tree/master/src/test/java/edu/emory/mathcs/cs323/utils/MathUtilsTest.java) under the `utils` package.
 * Add the following method to the `MathUtilsTest` class.
 * Make sure to include the [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html) annotation.
