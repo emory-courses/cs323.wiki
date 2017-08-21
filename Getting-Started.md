@@ -5,13 +5,12 @@
 
 ## IntelliJ
 
-* Download the community version of IntelliJ from [here](https://www.jetbrains.com/idea/download) and install.
-* Launch IntelliJ.
- * If it prompts to specify a working directory, keep the default one (`Workspace`).
- * If it shows a `Welcome` tab, close the tab.
-* Create a new project `CS323` by choosing `File -> New -> Java Project`.
-* Create a package `edu.emory.mathcs.cs323.utils` by right-clicking `[CS323] -> New -> Package`.
-* Create a class [`MathUtils`](../tree/master/src/main/java/edu/emory/mathcs/cs323/utils/MathUtils.java) by right-clicking `{utils} -> New -> Class`.
+* Download the community version of IntelliJ from [here](https://www.jetbrains.com/idea/download), install, and launch the program.
+* Click `Create New Project`:
+  * Choose `Java` on the left pane and set the project SDK to a java version `1.8.*`.
+  * Set the project name to `CS323`.
+* Right click on the `src` directory and create a new package called `edu.emory.mathcs.cs323.utils`.
+* Right click on the `edu.emory.mathcs.cs323.utils` package and create a new class called [`MathUtils`](../tree/master/src/main/java/edu/emory/mathcs/cs323/utils/MathUtils.java).
 * Add the following methods to the `MathUtils` class:
 ```
 static public int getMiddleIndex(int beginIndex, int endIndex)
@@ -24,14 +23,12 @@ static public void main(String[] args)
     System.out.println(getMiddleIndex(0, 10));
 }
 ```
-* Run the program by choosing `Run -> Run`.
+* Run the program by choosing `[Run] -> [Run]` on the top menu.
 * If you see `5` on the console, your program is successfully run.
 
 ## JUnit Test
 
-* Right click on the `CS323` project and choose `Build Path -> Add Libraries`.
-* Choose `JUnit` and add `JUnit 4`.
-* Create a class [`MathUtilsTest`](../tree/master/src/test/java/edu/emory/mathcs/cs323/utils/MathUtilsTest.java) under the `utils` package.
+* Right click on the `edu.emory.mathcs.cs323.utils` package and create a new class called [`MathUtilsTest`](../tree/master/src/test/java/edu/emory/mathcs/cs323/utils/MathUtilsTest.java).
 * Add the following method to the `MathUtilsTest` class.
  * Make sure to include the [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html) annotation.
 ```
@@ -41,5 +38,7 @@ public void getMiddleIndexTest()
     assertEquals(MathUtils.getMiddleIndex(0, 10), 5);
 }
 ```
-* Run the test by choosing `Run -> Run`.
+* You must see `@Test` in red. Hover over and add `JUnit5` to the classpath.
+* You must see `assertEquals` in red. Hover over and import the necessary component.
+* Run the test by choosing `[Run] -> Run`.
 * If you see a green bar, your test is passed.
