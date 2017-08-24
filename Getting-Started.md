@@ -45,4 +45,4 @@
 
 ## Quiz
 
-* Submit `MathUtils.java` and `MathUtilsTest.java`: https://canvas.emory.edu/courses/32844/assignments/68635
+* Submit `MathUtils.java` and `MathUtilsTest.java`: https://canvas.emory.edu/courses/32845/assignments/69821
