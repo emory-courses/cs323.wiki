@@ -5,7 +5,7 @@
 
 ## Office Hours
 
-* [Jinho Choi](http://mathcs.emory.edu/~choi): MW 11am - 1pm, MSC E414.
+* [Jinho Choi](http://mathcs.emory.edu/~choi): MW 2:30pm - 4:30pm, MSC E414.
 * [Gary Lai](http://gary-lai.com) and Ethan Zhou: Thurs 4pm - 6pm, MSC E308A.
 
 ## Textbook
