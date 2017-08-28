@@ -30,9 +30,6 @@
 
 * Right click on the `utils` package and create a class called [`MathUtilsTest`](../tree/master/src/utils/MathUtilsTest.java).
 * Add the following method to the `MathUtilsTest` class:
-  * Make sure to include the [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html) annotation.
-  * You must see `@Test` in red. Hover over and add `JUnit 5`.
-  * Import `org.junit.jupiter.api.Test` and `org.junit.jupiter.api.Assertions`.
    ```
    @Test
    public void getMiddleIndexTest()
@@ -40,6 +37,12 @@
        assertEquals(MathUtils.getMiddleIndex(0, 10), 5);
    }
    ```
+  * Make sure to include the [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html) annotation. You must see `@Test` in red. Hover over and add `JUnit 5`.
+  * Import the followings:
+      ```
+      import static org.junit.jupiter.api.Assertions.assertEquals;
+      import org.junit.jupiter.api.Test;
+      ```
 * Run the test by choosing `Run -> Run`.
 * If you see a green bar with the message "1 test passed", your program passed the unit test.
 
