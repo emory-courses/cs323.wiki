@@ -9,8 +9,8 @@
   * Choose "Java" on the left pane.
   * Make sure the project SDK indicates a java version "1.8.x".
 * Right click on the `src` directory and create a package called `utils`.
-* Right click on the `utils` package and create a class called [`MathUtils`](../tree/master/src/utils/MathUtils.java).
-* Add the following methods to the `MathUtils` class:
+* Right click on the `utils` package and create a class called [`Utils`](../tree/master/src/utils/Utils.java).
+* Add the following methods to the `Utils` class:
    ```
    static public int getMiddleIndex(int beginIndex, int endIndex)
    {
@@ -27,13 +27,13 @@
 
 ## JUnit Test
 
-* Right click on the `utils` package and create a class called [`MathUtilsTest`](../tree/master/src/utils/MathUtilsTest.java).
-* Add the following method to the `MathUtilsTest` class:
+* Right click on the `utils` package and create a class called [`UtilsTest`](../tree/master/src/utils/UtilsTest.java).
+* Add the following method to the `UtilsTest` class:
    ```
    @Test
    void getMiddleIndexTest()
    {
-       assertEquals(MathUtils.getMiddleIndex(0, 10), 5);
+       assertEquals(Utils.getMiddleIndex(0, 10), 5);
    }
    ```
   * Make sure to include the [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html) annotation. You must see `@Test` in red. Hover over and add `JUnit 5`.
@@ -53,4 +53,4 @@
 
 ## Quiz
 
-* Submit `MathUtils.java` and `MathUtilsTest.java`: https://canvas.emory.edu/courses/32845/assignments/69821
+* Submit `Utils.java` and `UtilsTest.java`: https://canvas.emory.edu/courses/32845/assignments/69821
