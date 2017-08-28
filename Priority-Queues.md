@@ -6,7 +6,7 @@
 ## Exercise
 
 * [Source codes](../tree/master/src/queue).
-* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/queue).
+* [Unit tests](../tree/master/src/queue/PriorityQueueTest.java).
 
 ## Quiz
 
