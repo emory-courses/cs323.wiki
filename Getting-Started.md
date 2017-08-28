@@ -32,7 +32,7 @@
 * Add the following method to the `MathUtilsTest` class:
    ```
    @Test
-   public void getMiddleIndexTest()
+   void getMiddleIndexTest()
    {
        assertEquals(MathUtils.getMiddleIndex(0, 10), 5);
    }
