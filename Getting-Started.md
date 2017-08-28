@@ -1,13 +1,13 @@
 ## Java Development Kit (JDK)
 
-* Download [JDK 9 Early Access Build](http://jdk.java.net/9/) and install.
+* Download [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/) and install.
 
 ## IntelliJ
 
 * Download the latest version of [IntelliJ](https://www.jetbrains.com/idea/download), install, and launch the program.
 * Create a new project called `CS323`:
   * Choose "Java" on the left pane.
-  * Make sure the project SDK indicates a java version "9".
+  * Make sure the project SDK indicates a java version "1.8.x".
 * Right click on the `src` directory and create a package called `utils`.
 * Right click on the `utils` package and create a class called [`MathUtils`](../tree/master/src/utils/MathUtils.java).
 * Add the following methods to the `MathUtils` class:
