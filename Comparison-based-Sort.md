@@ -12,7 +12,7 @@
 
 ## Quiz
 
-* Create classes `ShellSortPratt` and `ShellSortHibbard` under [`edu.emory.mathcs.cs323.sort.comparison`](../tree/master/src/sort/comparison) extending [`ShellSort`](../tree/master/src/sort/comparison/ShellSort.java).
+* Create classes `ShellSortPratt` and `ShellSortHibbard` under [`sort.comparison`](../tree/master/src/sort/comparison) extending [`ShellSort`](../tree/master/src/sort/comparison/ShellSort.java).
 * `ShellSortPratt` and `ShellSortHibbard` must use the Pratt and Hibbard sequences, respectively. Feel free to use the code in [`ShellSortKnuth`](../tree/master/src/sort/comparison/ShellSortKnuth.java):
  * Pratt: successive numbers of the form 2<sup><i>p</i></sup>3<sup><i>q</i></sup> (1, 2, 3, 4, 6, 8, 9, 12, ...)
  * Hibbard: 2<sup><i>k</i></sup> - 1 (1, 3, 7, 15, 31, 63, ...)
