@@ -18,3 +18,4 @@
  * Hibbard: 2<sup><i>k</i></sup> - 1 (1, 3, 7, 15, 31, 63, ...)
 * Run the [unit test](../tree/master/src/sort/test/SortTest.java) and make sure your sorting algorithms perform accurately.
 * Compare the speed between `ShellSortPratt`, `ShellSortHibbard`, and `ShellSortKnuth` using the [unit test](../tree/master/src/sort/test/SortTest.java). Write a report about the speed comparison and save it as `quiz2.pdf`.
+* Submit `ShellSortPratt.java`, `ShellSortHibbard.java`, and `quiz2.pdf`: 
