@@ -6,7 +6,7 @@
 ## Exercise
 
 * [Source codes](../tree/master/src/queue).
-* [Unit tests](../tree/master/src/queue/PriorityQueueTest.java).
+* [Unit tests](../tree/master/src/queue/test/PriorityQueueTest.java).
 
 ## Quiz
 
