@@ -8,4 +8,4 @@
 ## Exercise
 
 * [Source codes](../tree/master/src/sort/divide_conquer).
-* [Unit tests](../tree/master/src/sort/test).
+* [Unit tests](../tree/master/src/sort/test/SortTest.java).
