@@ -5,14 +5,14 @@
 |08/30| [Priority Queues: heap](https://www.slideshare.net/jchoi7s/cs323-priority-queues#42) | [ex](Priority-Queues), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/priority_queues.pdf) | [quiz 1](Priority-Queues#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz1_sol.pdf)) |
 |09/04| Labor Day | | |
 |09/06| [Sort: comparison-based](https://www.slideshare.net/jchoi7s/cs323-sort-comparisonbased) | [ex](Comparison-based-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/comparison_based_sort.pdf) | [quiz 2](Comparison-based-Sort#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz2_sol.pdf)) |
-|09/11| [Sort: divide and conquer](https://www.slideshare.net/jchoi7s/cs323-sort-divide-and-conquer) | [ex](Divide-and-Conquer-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [hw 1](Homework-1) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw1_sol.pdf)) |
-|09/13| [Sort: distribution-based](https://www.slideshare.net/jchoi7s/cs323-sort-distributionbased) | [ex](Distribution-based-Sort), [pdf](https://www.slideshare.net/jchoi7s/cs323-sort-distributionbased) | [quiz 3](Distribution-based-Sort#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz3_sol.pdf)) |
-|09/18| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees_ext.pdf) | [ex](Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) |  |
-|09/20| [Binary Search Trees: balanced](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees_ext.pdf) | [ex](Balanced-Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [quiz 4](https://canvas.emory.edu/courses/18911/quizzes/3413) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz4_sol.pdf)) | 
-|09/25| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie_ext.pdf) | [ex](Trie), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | [hw 2](https://canvas.emory.edu/courses/18911/assignments/14561) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2_sol.pdf)) |
-|09/27| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming_ext.pdf) | [ex](Dynamic-Programming), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [quiz 5](https://canvas.emory.edu/courses/18911/quizzes/3957) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz5_sol.pdf)) | 
-|10/02| [Longest Common Subsequence](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences_ext.pdf) | [ex](Longest-Common-Subsequence), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) |  | 
-|10/04| [Knapsack Problem](http://mathcs.emory.edu/~choi/courses/cs323/slides/knapsack_problem.pdf) | | |
+|09/11| IRMA | | || | 
+|09/13| [Sort: divide and conquer](https://www.slideshare.net/jchoi7s/cs323-sort-divide-and-conquer) | [ex](Divide-and-Conquer-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/divide_and_conquer_sort.pdf) | [hw 1](Homework-1) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw1_sol.pdf)) |
+|09/18| [Sort: distribution-based](https://www.slideshare.net/jchoi7s/cs323-sort-distributionbased) | [ex](Distribution-based-Sort), [pdf](https://www.slideshare.net/jchoi7s/cs323-sort-distributionbased) | [quiz 3](Distribution-based-Sort#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz3_sol.pdf)) |
+|09/20| [Binary Search Trees](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees_ext.pdf) | [ex](Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/binary_search_trees.pdf) |  |
+|09/25| [Binary Search Trees: balanced](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees_ext.pdf) | [ex](Balanced-Binary-Search-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/balanced_binary_search_trees.pdf) | [quiz 4](https://canvas.emory.edu/courses/18911/quizzes/3413) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz4_sol.pdf)) | 
+|09/27| [Tries](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie_ext.pdf) | [ex](Trie), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | [hw 2](https://canvas.emory.edu/courses/18911/assignments/14561) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2_sol.pdf)) |
+|10/02| [Dynamic Programming](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming_ext.pdf) | [ex](Dynamic-Programming), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [quiz 5](https://canvas.emory.edu/courses/18911/quizzes/3957) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz5_sol.pdf)) | 
+|10/04| [Longest Common Subsequence](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences_ext.pdf) | [ex](Longest-Common-Subsequence), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) |  | 
 |10/09| Fall Break | | |
 |10/11| [Review Session](#previous-exams) | | |
 |10/16| **Midterm Exam** | | |
@@ -31,6 +31,7 @@
 |11/29| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
 |12/04| [Review Session](#previous-exams) | ||
 |12/08| **Final Exam**: 8AM | ||
+
 
 ## Previous Exams ##
 
