@@ -15,7 +15,7 @@
 |10/04| [Longest Common Subsequence](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences_ext.pdf) | [ex](Longest-Common-Subsequence), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) |  | 
 |10/09| Fall Break | | |
 |10/11| [Review Session](#previous-exams) | | |
-|10/16| **Midterm Exam** | | |
+|10/16| Midterm Exam | | |
 |10/18| [Midterm Review](http://mathcs.emory.edu/~choi/courses/cs323/exams/midterm-16f-keys.pdf) | ||
 |10/23| [Minimum Spanning Trees: undirected](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) | [quiz 6](Minimum-Spanning-Trees#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf))  |
 |10/25| [Minimum Spanning Trees: proofs](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) |  |
@@ -30,7 +30,7 @@
 |11/27| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) |
 |11/29| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
 |12/04| [Review Session](#previous-exams) | ||
-|12/08| **Final Exam**: 8AM | ||
+|12/08| Final Exam: 8AM | ||
 
 
 ## Previous Exams ##
