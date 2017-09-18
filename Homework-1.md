@@ -23,11 +23,11 @@ Each row in the input array has one of the following properties:
 * Mostly sorted in descending order (e.g., the 4th row).
 * Randomly distributed (e.g., the 5th row).
 
-Perhaps, the easiest way is to merge all rows in the input array into an 1D-array then sort it. The implementation of this strategy is provided to establish the baseline: [`HybridSortChoi`](../tree/master/src/main/java/edu/emory/mathcs/cs323/hw/hybridsort/HybridSortChoi.java). Your goal is to design a sorting mechanism that gives a noticeable speed-up over this baseline.
+Perhaps, the easiest way is to merge all rows in the input array into an 1D-array then sort it. The implementation of this strategy is provided to establish the baseline: [`HybridSortChoi`](../tree/master/src/sort/hw/hybridsort/HybridSortChoi.java). Your goal is to design a sorting mechanism that gives a noticeable speed-up over this baseline.
 
 ## Task
 
-* Create a class `HybridSortLastname` (e.g., `HybridSortChoi`) implementing the interface [`HybridSort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/hw/hybridsort/HybridSort.java) under the package [`hybridsort`](../tree/master/src/main/java/edu/emory/mathcs/cs323/hw/hybridsort/).
+* Create a class `HybridSortLastname` (e.g., `HybridSortChoi`) implementing the interface [`HybridSort`](../tree/master/src/sort/hw/hybridsort/HybridSort.java) under the package [`hybridsort`](../tree/master/src/sort/hw/hybridsort/).
 * Override the `sort` method and test your program for accuracy and speed using [`HybridSortTest`](../tree/master/src/test/java/edu/emory/mathcs/cs323/hw/hybridsort/HybridSortTest.java). Try different input arrays; you are responsible for the robustness of your program. Also, try different configurations for the speed comparison (e.g., row size, column size, shuffle ratio).
 * Write a report describing the logic behind your mechanism and the speed comparison against the baseline. Save your report as `hw1.pdf`.
 
