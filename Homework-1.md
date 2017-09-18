@@ -30,6 +30,7 @@ Perhaps, the easiest way is to merge all rows in the input array into an 1D-arra
 * Create a class `HybridSortLastname` (e.g., `HybridSortChoi`) implementing the interface [`HybridSort`](../tree/master/src/sort/hybrid/HybridSort.java) under the package [`hybridsort`](../tree/master/src/sort/hybrid/).
 * Override the `sort` method and test your program for accuracy and speed using [`HybridSortTest`](../tree/master/src/sort/hybrid/HybridSortTest.java). Try different input arrays; you are responsible for the robustness of your program. Also, try different configurations for the speed comparison (e.g., row size, column size, shuffle ratio).
 * Write a report describing the logic behind your mechanism and the speed comparison against the baseline. Save your report as `hw1.pdf`.
+* Submit `HybridSortLastname.java` and `hw1.pdf`: https://canvas.emory.edu/courses/32845/assignments/77474
 
 ## Note
 
