@@ -4,5 +4,5 @@
 
 ## Exercise
 
-* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/trie).
-* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/trie).
+* [Source codes](../tree/master/src/trie).
+* [Unit tests](../tree/master/src/trie/test).
