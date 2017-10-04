@@ -45,7 +45,7 @@ Pick:
 ## Task
 
 1. Create a class called `LastNameAutocomplete` (e.g., `ChoiAutocomplete`).
-   * This class extends [`Trie`](../tree/master/src/cs323/trie/Trie.java) and implements [`IAutocomplete`](../tree/master/src/cs323/trie/autocomplete/IAutocomplete.java).
+   * This class extends [`Trie`](../tree/master/src/trie/Trie.java) and implements [`IAutocomplete`](../tree/master/src/trie/autocomplete/IAutocomplete.java).
 1. Store all words from the dictionary file to `LastNameAutocomplete`.
    * The value type is a collection of strings (e.g., `List<String>`).
 1. Get a prefix from the standard input and print 20 candidates matching the prefix if exists.  The most recently selected candidate should appear at the top, the 2nd most recently selected candidate should appear at the 2nd, and so on.  The rest of the candidate list should be filled with the shortest words matching the prefix. Make sure the same candidate does not appear more than once.
