@@ -73,7 +73,7 @@ Pick:
 * I wrote [`LengthComparator`](../tree/master/src/utils/LengthComparator.java), which can be used for comparing string lengths.
 * Take a look at [Map](http://docs.oracle.com/javase/7/docs/api/java/util/Map.html) if you are not familiar with methods in the standard library.
 * If you are having trouble with implementing `getCandidates`, think about how to traverse the trie given any node.
-* If you are having trouble with implementing `pickCandidate`, take a look at [`Trie#put`](../tree/master/src/trie/Trie.java).
+* If you are having trouble with implementing `pickCandidate`, take a look at [`Trie#put`](../tree/master/src/trie/Trie.java#L48).
 * If there are more than one candidate with the same lengths, they should be sorted alphabetically.
 * You are not allowed to use any type of [Map](http://docs.oracle.com/javase/8/docs/api/java/util/Map.html) to store candidates for this homework.
 * Your program should be able to handle prefixes or candidates that do not exist in the dictionary.
