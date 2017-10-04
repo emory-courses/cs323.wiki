@@ -58,6 +58,7 @@ Pick:
    * `@param candidate` the selected candidate for the prefix.
 1. Keep repeating 3 and 4.
    * [`RunAutocomplete`](../tree/master/src/trie/autocomplete/RunAutocomplete.java), [`DummyAutocomplete`](../tree/master/src/trie/autocomplete/DummyAutocomplete.java).
+1. Submit `LastnameAutocomplete.java`: https://canvas.emory.edu/courses/32845/assignments/80853
 
 ## Extra credit
 
