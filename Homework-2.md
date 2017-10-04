@@ -57,7 +57,7 @@ Pick:
    * `@param prefix` the prefix.
    * `@param candidate` the selected candidate for the prefix.
 1. Keep repeating 3 and 4.
-   * [`RunAutocomplete`](../tree/master/src/main/java/edu/emory/mathcs/cs323/hw/autocomplete/RunAutocomplete.java), [`DummyAutocomplete`](../tree/master/src/main/java/edu/emory/mathcs/cs323/hw/autocomplete/DummyAutocomplete.java).
+   * [`RunAutocomplete`](../tree/master/src/trie/autocomplete/RunAutocomplete.java), [`DummyAutocomplete`](../tree/master/src/trie/autocomplete/DummyAutocomplete.java).
 
 ## Extra credit
 
