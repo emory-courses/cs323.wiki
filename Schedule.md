@@ -14,7 +14,7 @@
 |10/02| [Tries](https://www.slideshare.net/jchoi7s/cs323-trie) | [ex](Trie), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/trie.pdf) | [hw 2](https://github.com/emory-courses/cs323/wiki/Homework-2) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw2_sol.pdf)) | 
 |10/04| [Dynamic Programming](https://www.slideshare.net/jchoi7s/cs323-dynamic-programming) | [ex](Dynamic-Programming), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/dynamic_programming.pdf) | [quiz 5](Dynamic-Programming#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz5_sol.pdf)) |
 |10/09| Fall Break | | |
-|10/11| [Longest Common Subsequence](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences_ext.pdf) | [ex](Longest-Common-Subsequence), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | |
+|10/11| [Longest Common Subsequence](https://www.slideshare.net/jchoi7s/cs323-longest-common-subsequences) | [ex](Longest-Common-Subsequence), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | |
 |10/16| [Review Session](#previous-exams) | | |
 |10/18| Midterm Exam | ||
 |10/23| [Minimum Spanning Trees: undirected](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) | [quiz 6](Minimum-Spanning-Trees#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf))  |
