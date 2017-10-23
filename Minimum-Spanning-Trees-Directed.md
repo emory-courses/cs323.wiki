@@ -5,7 +5,7 @@
 ## Exercise
 
 * [Source codes](../tree/master/src/graph/span/MSTEdmonds.java).
-* [Unit tests](../tree/master/src/span/test).
+* [Unit tests](../tree/master/src/graph/span/test).
 
 ## Quiz
 
