@@ -8,7 +8,7 @@
 ## Exercise
 
 * [Source codes](../tree/master/src/graph/span).
-* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/graph/span).
+* [Unit tests](../tree/master/src/graph/span/test).
 
 ## Quiz
 
