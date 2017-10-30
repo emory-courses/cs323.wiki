@@ -15,7 +15,7 @@ Your task is to write a program that find all minimum spanning trees given an un
 
 ## Extra Credit
 
-* Create an interesting graph and submit both the source code (as in [MSTAllTest](../tree/master/src/test/java/edu/emory/mathcs/cs323/graph/span/MSTAllTest.java)) and the diagram representing your graph (up to 1 point).
+* Create an interesting graph and submit both the source code (as in [`MSTAllTest`](../tree/master/src/graph/span/test/MSTAllTest.java)) and the diagram representing your graph (up to 1 point).
 * Submit two codes, one finding all minimum spanning trees using Prim's algorithm and the other using Kruskal's algorithm (up to 2 point).
 * Compress all source codes and necessary files to `hw3-ex.zip` and submit it to canvas: 
 
