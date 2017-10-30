@@ -16,19 +16,19 @@
 |10/09| Fall Break | | |
 |10/11| [Longest Common Subsequence](https://www.slideshare.net/jchoi7s/cs323-longest-common-subsequences) | [ex](Longest-Common-Subsequence), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | |
 |10/16| [Review Session](#previous-exams) | | |
-|10/18| Midterm Exam | ||
-|10/23| [Minimum Spanning Trees: undirected](https://www.slideshare.net/jchoi7s/cs323-minimum-spanning-trees-undirected) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) | [quiz 6](Minimum-Spanning-Trees#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf))  |
-|10/25| [Minimum Spanning Trees: proofs](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) |  |
-|10/30| [Minimum Spanning Trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed_ext.pdf) | [ex](Minimum-Spanning-Trees-Directed), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed.pdf) | [quiz 7](Minimum-Spanning-Trees-Directed#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf)), [hw 3](Homework-3) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw3_sol.pdf)) |
-|11/01| [Topological Sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | [ex](Topological-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort_ext.pdf) |  |
+|10/18| Midterm Exam | | |
+|10/23| Midterm Review | | |
+|10/25| [Minimum Spanning Trees: undirected](https://www.slideshare.net/jchoi7s/cs323-minimum-spanning-trees-undirected) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) | [quiz 6](Minimum-Spanning-Trees#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf))  |
+|10/30| [Minimum Spanning Trees: proofs](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) | [hw 3](Homework-3) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw3_sol.pdf)) |
+|11/01| [Minimum Spanning Trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed_ext.pdf) | [ex](Minimum-Spanning-Trees-Directed), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed.pdf) | [quiz 7](Minimum-Spanning-Trees-Directed#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf)) |
 |11/06| [Network Flow: ford-fulkerson algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow_ext.pdf)  |  |
 |11/08| [Network Flow: max-flow, min-cut theorem](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow.pdf) | [ex](Network-Flow), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/network_flow_ext.pdf) | [quiz 8](Network-Flow#quiz) |
 |11/13| [Network Flow: simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | |
 |11/15| [Shortest Path](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) | [ex](Shortest-Path), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path_ext.pdf) | [quiz 9](Shortest-Path#quiz), [hw 4](Homework-4) |
-|11/20| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | |
-|11/22| Thanksgiving Recess |
-|11/27| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) |
-|11/29| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | |
+|11/20| [Topological Sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | [ex](Topological-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort_ext.pdf) |  |
+|11/22| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) |
+|11/27| Thanksgiving Recess |
+|11/29| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | |
 |12/04| [Review Session](#previous-exams) | ||
 |12/08| Final Exam: 8AM | ||
 
