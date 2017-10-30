@@ -4,7 +4,7 @@ Your task is to write a program that find all minimum spanning trees given an un
 
 ## Task
 
-* Create a class `MSTLastname` (e.g., `MSTChoi`) that implements the [`MSTAll`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/span/MSTAll.java) interface.
+* Create a class `MSTLastname` (e.g., `MSTChoi`) that implements the [`MSTAll`](../tree/master/src/graph/span/MSTAll.java) interface.
 * Override the `getMinimumSpanningTrees` method in `MSTLastname`.
  * Pick either [Prim's](http://en.wikipedia.org/wiki/Prim's_algorithm) or [Kruskal's](http://en.wikipedia.org/wiki/Kruskal's_algorithm) algorithm for finding minimum spanning trees.
  * `@param graph` an undirected graph containing zero to many spanning trees.
