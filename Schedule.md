@@ -17,7 +17,7 @@
 |10/11| [Longest Common Subsequence](https://www.slideshare.net/jchoi7s/cs323-longest-common-subsequences) | [ex](Longest-Common-Subsequence), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/longest_common_subsequences.pdf) | |
 |10/16| [Review Session](#previous-exams) | | |
 |10/18| Midterm Exam | | |
-|10/23| Midterm Review | | |
+|10/23| [Midterm Review](http://mathcs.emory.edu/~choi/courses/cs323/assignments/midterm) | | |
 |10/25| [Minimum Spanning Trees: undirected](https://www.slideshare.net/jchoi7s/cs323-minimum-spanning-trees-undirected) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) | [quiz 6](Minimum-Spanning-Trees#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf))  |
 |10/30| [Minimum Spanning Trees: proofs](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected_ext.pdf) | [ex](Minimum-Spanning-Trees), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_undirected.pdf) | [hw 3](Homework-3) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/hw3_sol.pdf)) |
 |11/01| [Minimum Spanning Trees: directed](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed_ext.pdf) | [ex](Minimum-Spanning-Trees-Directed), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/minimum_spanning_trees_directed.pdf) | [quiz 7](Minimum-Spanning-Trees-Directed#quiz) ([sol](http://mathcs.emory.edu/~choi/courses/cs323/assignments/quiz6_sol.pdf)) |
