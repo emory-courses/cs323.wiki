@@ -7,8 +7,8 @@
 
 ## Exercise
 
-* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/flow).
-* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/graph/flow).
+* [Source codes](../tree/master/src/graph/flow).
+* [Unit tests](../tree/master/src/graph/flow/test/FordFulkersonTest.java).
 * [Online simplex tool](http://www.zweigmedia.com/RealWorld/simplex.html).
 
 ## Quiz
