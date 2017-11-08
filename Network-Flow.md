@@ -8,7 +8,7 @@
 ## Exercise
 
 * [Source codes](../tree/master/src/graph/flow).
-* [Unit tests](../tree/master/src/graph/flow/test/FordFulkersonTest.java).
+* [Unit tests](../tree/master/src/graph/test/FordFulkersonTest.java).
 * [Online simplex tool](http://www.zweigmedia.com/RealWorld/simplex.html).
 
 ## Quiz
