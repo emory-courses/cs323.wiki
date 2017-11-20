@@ -6,8 +6,8 @@
 
 ## Exercise
 
-* [Source codes](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/path).
-* [Unit tests](../tree/master/src/test/java/edu/emory/mathcs/cs323/graph/path).
+* [Source codes](../tree/master/src/graph/path).
+* [Unit tests](../tree/master/src/graph/test/PathDijkstraTest.java).
 
 ## Quiz
 
