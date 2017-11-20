@@ -12,7 +12,7 @@
 ## Quiz
 
 * Prove the soundness of Dijkstra's algorithm using induction.
-* Write a report that includes your proof and save it as `quiz9.pdf`. Submit your report to https://canvas.emory.edu/courses/18911/assignments/18194
+* Write a report that includes your proof and save it as `quiz9.pdf`. Submit your report to https://canvas.emory.edu/courses/32845/assignments/93013
 
 ### Proof by Induction
 
