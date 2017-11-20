@@ -26,8 +26,8 @@
 |11/13| [Network Flow: simplex algorithm](http://mathcs.emory.edu/~choi/courses/cs323/slides/simplex_algorithm.pdf) | | |
 |11/15| [Shortest Path](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path.pdf) | [ex](Shortest-Path), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/shortest_path_ext.pdf) | [quiz 9](Shortest-Path#quiz), [hw 4](Homework-4) |
 |11/20| [Topological Sort](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort.pdf) | [ex](Topological-Sort), [pdf](http://mathcs.emory.edu/~choi/courses/cs323/slides/topological_sort_ext.pdf) |  |
-|11/22| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) |
-|11/27| Thanksgiving Recess |
+|11/22| Thanksgiving Recess | | |
+|11/27| [Graph Matching](http://mathcs.emory.edu/~choi/courses/cs323/slides/graph_matching.pdf) | | [quiz 10](Graph-Matching#quiz) | |
 |11/29| [Intractability](http://mathcs.emory.edu/~choi/courses/cs323/slides/intractability.pdf) | | |
 |12/04| [Review Session](#previous-exams) | ||
 |12/08| Final Exam: 8AM | ||
