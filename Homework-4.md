@@ -6,7 +6,7 @@ Your goal is to write a program that finds the shortest path between two Wikiped
 Here are the steps to follow:
 
 1. Download [`wiki-titles-small.txt`](http://www.mathcs.emory.edu/%7Echoi/courses/cs323/dat/wiki-titles-small.txt) and [`wiki-links-small.txt`](http://www.mathcs.emory.edu/%7Echoi/courses/cs323/dat/wiki-links-small.txt) data.
-1. Download the [`SPWiki`](../tree/master/src/main/java/edu/emory/mathcs/cs323/graph/path/SPWiki.java) class and rename it to `SPWikiLastname`.
+1. Download the [`SPWiki`](../tree/master/src/graph/path/SPWiki.java) class and rename it to `SPWikiLastname`.
 1. Modify `SPWikiLastname` to find the shortest paths between 10 pairs of Wikipedia articles of your choice.
 
 ## Data
